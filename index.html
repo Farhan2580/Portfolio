@@ -3,14 +3,21 @@
 <head>
    <meta charset="utf-8">
    <title>Farhan Labib | Portfolio</title>
+   <link rel="icon" href="images/icons/favicon.svg" type="image/svg+xml">
+   <link rel="icon" href="images/icons/favicon-32.png" sizes="32x32" type="image/png">
+   <link rel="apple-touch-icon" href="images/icons/apple-touch-icon.png">
    <meta name="viewport" content="width=device-width, initial-scale=1">
    <meta name="description" content="Explore Farhan Labib's portfolio: a Computer Science and Engineering graduate interested in web development, software engineering, data science, machine learning, AI, and data analytics.">
    <meta property="og:type" content="website">
    <meta property="og:title" content="Farhan Labib | Portfolio">
    <meta property="og:description" content="Explore Farhan Labib's portfolio: a Computer Science and Engineering graduate interested in web development, software engineering, data science, machine learning, AI, and data analytics.">
    <meta property="og:url" content="https://farhan2580.github.io/Portfolio/">
-   <meta property="og:image" content="https://farhan2580.github.io/Portfolio/images/profile-pic.jpg">
+   <meta property="og:image" content="https://farhan2580.github.io/Portfolio/images/share-banner.jpg">
+   <meta property="og:image:width" content="1200">
+   <meta property="og:image:height" content="630">
+   <meta property="og:image:alt" content="Farhan Labib, Computer Science graduate, with screenshots of GadgetFlow, Roadside Haven and Forma Math Studio">
    <meta name="twitter:card" content="summary_large_image">
+   <meta name="twitter:image" content="https://farhan2580.github.io/Portfolio/images/share-banner.jpg">
    <link rel="canonical" href="https://farhan2580.github.io/Portfolio/">
    <link rel="stylesheet" href="css/base.css">  
    <link rel="stylesheet" href="css/main.css">
@@ -500,25 +507,25 @@
     const KNOWLEDGE_BASE = [
         {
             id: 'greeting',
-            keywords: ['hi', 'hello', 'hey', 'good morning', 'good afternoon', 'salam', 'assalamu alaikum', 'salaam', 'kemon acho', 'ki obostha', 'à¦¹à§à¦¯à¦¾à¦²à§‹', 'à¦¹à¦¾à¦‡', 'à¦¸à¦¾à¦²à¦¾à¦®', 'à¦•à§‡à¦®à¦¨ à¦†à¦›à§‹'],
+            keywords: ['hi', 'hello', 'hey', 'good morning', 'good afternoon', 'salam', 'assalamu alaikum', 'salaam', 'kemon acho', 'ki obostha', 'হ্যালো', 'হাই', 'সালাম', 'কেমন আছো'],
             answers: {
                 en: "Hi! Ask me about Farhan's skills, projects, education, CV, or how to contact him.",
-                bn: "à¦¹à§à¦¯à¦¾à¦²à§‹! Farhan-à¦à¦° à¦¦à¦•à§à¦·à¦¤à¦¾, à¦ªà§à¦°à¦œà§‡à¦•à§à¦Ÿ, à¦ªà§œà¦¾à¦¶à§‹à¦¨à¦¾, CV à¦¬à¦¾ à¦¯à§‹à¦—à¦¾à¦¯à§‹à¦—à§‡à¦° à¦¤à¦¥à§à¦¯ à¦œà¦¾à¦¨à¦¤à§‡ à¦ªà§à¦°à¦¶à§à¦¨ à¦•à¦°à§à¦¨à¥¤",
+                bn: "হ্যালো! Farhan-এর দক্ষতা, প্রজেক্ট, পড়াশোনা, CV বা যোগাযোগের তথ্য জানতে প্রশ্ন করুন।",
                 banglish: "Hello! Farhan-er skills, project, porashona, CV ba contact niye jiggesh korun."
             }
         },
         {
             id: 'assistant',
-            keywords: ['who are you', 'what can you do', 'your purpose', 'your role', 'help me', 'tumi ke', 'ki jano', 'ki bolte paro', 'à¦¤à§à¦®à¦¿ à¦•à§‡', 'à¦•à§€ à¦œà¦¾à¦¨à¦¤à§‡ à¦ªà¦¾à¦°à§‹', 'à¦•à§€ à¦¬à¦²à¦¤à§‡ à¦ªà¦¾à¦°à§‹'],
+            keywords: ['who are you', 'what can you do', 'your purpose', 'your role', 'help me', 'tumi ke', 'ki jano', 'ki bolte paro', 'তুমি কে', 'কী জানতে পারো', 'কী বলতে পারো'],
             answers: {
                 en: "I'm a portfolio FAQ assistant. I answer from the information published on this site; I'm not a generative AI, so I won't guess details that aren't listed.",
-                bn: "à¦†à¦®à¦¿ à¦à¦‡ portfolio-à¦° à¦¤à¦¥à§à¦¯à¦­à¦¿à¦¤à§à¦¤à¦¿à¦• FAQ assistant; generative AI à¦¨à¦‡à¥¤ à¦¸à¦¾à¦‡à¦Ÿà§‡ à¦¨à§‡à¦‡ à¦à¦®à¦¨ à¦¤à¦¥à§à¦¯ à¦…à¦¨à§à¦®à¦¾à¦¨ à¦•à¦°à§‡ à¦¬à¦²à¦¿ à¦¨à¦¾à¥¤",
+                bn: "আমি এই portfolio-র তথ্যভিত্তিক FAQ assistant; generative AI নই। সাইটে নেই এমন তথ্য অনুমান করে বলি না।",
                 banglish: "Ami ei portfolio-r FAQ assistant. Website-e deya tothyo theke uttor dei; nei emon tothyo guess kori na."
             }
         },
         {
             id: 'identity',
-            keywords: ['who is farhan', 'about farhan', 'tell me about him', 'tell me about farhan', 'introduce farhan', 'what does farhan do', 'what does he do', 'farhan background', 'farhan labib', 'farhan ke', 'farhan somporke', 'farhan shomporke', 'tar bepare', 'ki kore', 'ki kaj kore', 'à¦“ à¦•à§‡', 'à¦«à¦¾à¦°à¦¹à¦¾à¦¨ à¦•à§‡', 'à¦«à¦¾à¦°à¦¹à¦¾à¦¨ à¦¸à¦®à§à¦ªà¦°à§à¦•à§‡', 'à¦«à¦¾à¦°à¦¹à¦¾à¦¨ à¦•à§€ à¦•à¦°à§‡à¦¨', 'à¦¸à§‡ à¦•à§€ à¦•à¦°à§‡'],
+            keywords: ['who is farhan', 'about farhan', 'tell me about him', 'tell me about farhan', 'introduce farhan', 'what does farhan do', 'what does he do', 'farhan background', 'farhan labib', 'farhan ke', 'farhan somporke', 'farhan shomporke', 'tar bepare', 'ki kore', 'ki kaj kore', 'ও কে', 'ফারহান কে', 'ফারহান সম্পর্কে', 'ফারহান কী করেন', 'সে কী করে'],
             answers: {
                 en: "Farhan Labib is a Computer Science and Engineering graduate from the University of Asia Pacific. His interests include web development, software engineering, data science, machine learning, artificial intelligence, and data analytics. His portfolio also highlights academic and software projects.",
                 bn: "Farhan Labib University of Asia Pacific থেকে Computer Science and Engineering-এ স্নাতক সম্পন্ন করেছেন। তাঁর আগ্রহের ক্ষেত্র হলো web development, software engineering, data science, machine learning, artificial intelligence (AI), এবং data analytics। তাঁর portfolio-তে academic ও software project-ও তুলে ধরা হয়েছে।",
@@ -527,61 +534,70 @@
         },
         {
             id: 'skills',
-            keywords: ['skill', 'skills', 'technology', 'technologies', 'tech stack', 'programming language', 'expertise', 'python', 'django', 'c++', 'c language', 'machine learning', 'deep learning', 'sql', 'mysql', 'git', 'github', 'ki ki pare', 'ki ki jane', 'kon language', 'what can he do', 'à¦¦à¦•à§à¦·à¦¤à¦¾', 'à¦¸à§à¦•à¦¿à¦²', 'à¦ªà§à¦°à§‹à¦—à§à¦°à¦¾à¦®à¦¿à¦‚', 'à¦•à§‹à¦¨ à¦­à¦¾à¦·à¦¾', 'à¦•à¦¿ à¦•à¦¿ à¦ªà¦¾à¦°à§‡', 'à¦•à§€ à¦•à§€ à¦ªà¦¾à¦°à§‡', 'à¦•à¦¿ à¦œà¦¾à¦¨à§‡'],
+            keywords: ['skill', 'skills', 'technology', 'technologies', 'tech stack', 'programming language', 'expertise', 'python', 'django', 'c++', 'c language', 'machine learning', 'deep learning', 'sql', 'mysql', 'git', 'github', 'ki ki pare', 'ki ki jane', 'kon language', 'what can he do', 'দক্ষতা', 'স্কিল', 'প্রোগ্রামিং', 'কোন ভাষা', 'কি কি পারে', 'কী কী পারে', 'কি জানে'],
             answers: {
                 en: "The skills listed on the portfolio are Python, Django, C/C++, Machine Learning, Deep Learning, SQL/MySQL, and Git/GitHub. The site doesn't specify a proficiency level for each.",
-                bn: "Portfolio-à¦¤à§‡ Python, Django, C/C++, Machine Learning, Deep Learning, SQL/MySQL à¦à¦¬à¦‚ Git/GitHub à¦‰à¦²à§à¦²à§‡à¦– à¦†à¦›à§‡à¥¤ à¦ªà§à¦°à¦¤à¦¿à¦Ÿà¦¿ à¦¦à¦•à§à¦·à¦¤à¦¾à¦° level à¦†à¦²à¦¾à¦¦à¦¾ à¦•à¦°à§‡ à¦¦à§‡à¦“à§Ÿà¦¾ à¦¨à§‡à¦‡à¥¤",
+                bn: "Portfolio-তে Python, Django, C/C++, Machine Learning, Deep Learning, SQL/MySQL এবং Git/GitHub উল্লেখ আছে। প্রতিটি দক্ষতার level আলাদা করে দেওয়া নেই।",
                 banglish: "Portfolio-te Python, Django, C/C++, Machine Learning, Deep Learning, SQL/MySQL ebong Git/GitHub ullekh ache. Protiti skill-er level alada kore deya nei."
             }
         },
         {
             id: 'projects',
-            keywords: ['projects', 'project', 'portfolio work', 'what has he built', 'what did he build', 'his work', 'work on', 'projects list', 'ki project', 'ki ki project', 'ki baniyeche', 'ki banayche', 'ki kaj koreche', 'ki niye kaj', 'à¦ªà§à¦°à¦œà§‡à¦•à§à¦Ÿ', 'à¦ªà§à¦°à¦•à¦²à§à¦ª', 'à¦•à§€ à¦¬à¦¾à¦¨à¦¿à§Ÿà§‡à¦›à§‡', 'à¦•à¦¿ à¦¬à¦¾à¦¨à¦¿à§Ÿà§‡à¦›à§‡', 'à¦•à§€ à¦•à§€ à¦ªà§à¦°à¦œà§‡à¦•à§à¦Ÿ', 'à¦•à§€ à¦¨à¦¿à§Ÿà§‡ à¦•à¦¾à¦œ'],
+            keywords: ['projects', 'project', 'portfolio work', 'what has he built', 'what did he build', 'his work', 'work on', 'projects list', 'ki project', 'ki ki project', 'ki baniyeche', 'ki banayche', 'ki kaj koreche', 'ki niye kaj', 'প্রজেক্ট', 'প্রকল্প', 'কী বানিয়েছে', 'কি বানিয়েছে', 'কী কী প্রজেক্ট', 'কী নিয়ে কাজ'],
             answers: {
-                en: "Projects featured here:<br>â€¢ <b>Forma Math Studio</b> â€” scientific calculators and visual math tools.<br>â€¢ <b>GadgetFlow E-commerce</b> â€” Django and Python.<br>â€¢ <b>Catch the Egg Game</b> â€” C++ and iGraphics.<br>â€¢ <b>Sleep Stage Classification</b> â€” deep-learning research using Python and EEG data.",
-                bn: "à¦à¦–à¦¾à¦¨à§‡ à¦¯à§‡ project-à¦—à§à¦²à§‹ à¦†à¦›à§‡:<br>â€¢ <b>Forma Math Studio</b> â€” scientific calculator à¦“ visual math toolsà¥¤<br>â€¢ <b>GadgetFlow E-commerce</b> â€” Django à¦“ Pythonà¥¤<br>â€¢ <b>Catch the Egg Game</b> â€” C++ à¦“ iGraphicsà¥¤<br>â€¢ <b>Sleep Stage Classification</b> â€” Python à¦“ EEG data-à¦­à¦¿à¦¤à§à¦¤à¦¿à¦• deep-learning researchà¥¤",
-                banglish: "Portfolio-te deya project:<br>â€¢ <b>Forma Math Studio</b> â€” scientific calculator o visual math tools.<br>â€¢ <b>GadgetFlow E-commerce</b> â€” Django o Python.<br>â€¢ <b>Catch the Egg Game</b> â€” C++ o iGraphics.<br>â€¢ <b>Sleep Stage Classification</b> â€” Python o EEG data diye deep-learning research."
+                en: "Projects featured here:<br>• <b>Forma Math Studio</b> — scientific calculators and visual math tools.<br>• <b>GadgetFlow E-commerce</b> — Django and Python.<br>• <b>Roadside Haven</b> — Unity game prototype built with C#.<br>• <b>Catch the Egg Game</b> — C++ and iGraphics.<br>• <b>Sleep Stage Classification</b> — deep-learning research using Python and EEG data.",
+                bn: "এখানে যে project-গুলো আছে:<br>• <b>Forma Math Studio</b> — scientific calculator ও visual math tools।<br>• <b>GadgetFlow E-commerce</b> — Django ও Python।<br>• <b>Roadside Haven</b> — Unity ও C#-এ তৈরি game prototype।<br>• <b>Catch the Egg Game</b> — C++ ও iGraphics।<br>• <b>Sleep Stage Classification</b> — Python ও EEG data-ভিত্তিক deep-learning research।",
+                banglish: "Portfolio-te deya project:<br>• <b>Forma Math Studio</b> — scientific calculator o visual math tools.<br>• <b>GadgetFlow E-commerce</b> — Django o Python.<br>• <b>Roadside Haven</b> — Unity o C# diye toiri game prototype.<br>• <b>Catch the Egg Game</b> — C++ o iGraphics.<br>• <b>Sleep Stage Classification</b> — Python o EEG data diye deep-learning research."
             }
         },
         {
             id: 'ecommerce',
-            keywords: ['e-commerce', 'ecommerce', 'online shop', 'online store', 'shopping app', 'ecom'],
+            keywords: ['e-commerce', 'ecommerce', 'online shop', 'online store', 'shopping app', 'ecom', 'gadgetflow', 'gadget flow', 'gadget store', 'গ্যাজেট', 'ই-কমার্স'],
             answers: {
-                en: "The E-commerce Web App is listed as a full-stack Django/Python application with authentication and backend workflows. <a href=\"https://github.com/Farhan2580/E-commerce.git\" target=\"_blank\" rel=\"noopener noreferrer\">View its GitHub repository</a>.",
-                bn: "E-commerce Web App-à¦Ÿà¦¿ Django/Python-à¦ à¦¤à§ˆà¦°à¦¿ full-stack application; portfolio-à¦¤à§‡ authentication à¦“ backend workflow-à¦à¦° à¦•à¦¥à¦¾ à¦¬à¦²à¦¾ à¦¹à§Ÿà§‡à¦›à§‡à¥¤ <a href=\"https://github.com/Farhan2580/E-commerce.git\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub repository à¦¦à§‡à¦–à§à¦¨</a>à¥¤",
-                banglish: "E-commerce Web App-ti Django/Python-e toiri full-stack application; portfolio-te authentication o backend workflow-er kotha ache. <a href=\"https://github.com/Farhan2580/E-commerce.git\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub repository dekhun</a>."
+                en: "GadgetFlow is a Django gadget store with a 3D product showroom, category filters, cart, product compare and a PC builder. <a href=\"https://farhan-gadgetflow.onrender.com/\" target=\"_blank\" rel=\"noopener noreferrer\">Open the live demo</a> (the free server can take up to a minute to wake up) or <a href=\"https://github.com/Farhan2580/E-commerce.git\" target=\"_blank\" rel=\"noopener noreferrer\">view the GitHub repository</a>.",
+                bn: "GadgetFlow হলো Django দিয়ে তৈরি একটি gadget store। এতে 3D product showroom, category filter, cart, product compare আর PC builder আছে। <a href=\"https://farhan-gadgetflow.onrender.com/\" target=\"_blank\" rel=\"noopener noreferrer\">Live demo দেখুন</a> (প্রথমবার খুলতে এক মিনিট পর্যন্ত লাগতে পারে) অথবা <a href=\"https://github.com/Farhan2580/E-commerce.git\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub repository দেখুন</a>।",
+                banglish: "GadgetFlow holo Django diye toiri ekta gadget store. Ekhane 3D product showroom, category filter, cart, product compare ar PC builder ache. <a href=\"https://farhan-gadgetflow.onrender.com/\" target=\"_blank\" rel=\"noopener noreferrer\">Live demo dekhun</a> (prothombar khulte ek minute porjonto lagte pare) ba <a href=\"https://github.com/Farhan2580/E-commerce.git\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub repository dekhun</a>."
             }
         },
         {
             id: 'mathStudio',
-            keywords: ['forma', 'forma math', 'math studio', 'math calculator', 'scientific calculator', 'calculator project', 'calculator', 'visual math', 'à¦—à¦£à¦¿à¦¤ à¦•à§à¦¯à¦¾à¦²à¦•à§à¦²à§‡à¦Ÿà¦°', 'à¦•à§à¦¯à¦¾à¦²à¦•à§à¦²à§‡à¦Ÿà¦°', 'à¦«à¦°à¦®à¦¾', 'à¦®à§à¦¯à¦¾à¦¥ à¦¸à§à¦Ÿà§à¦¡à¦¿à¦“'],
+            keywords: ['forma', 'forma math', 'math studio', 'math calculator', 'scientific calculator', 'calculator project', 'calculator', 'visual math', 'গণিত ক্যালকুলেটর', 'ক্যালকুলেটর', 'ফরমা', 'ম্যাথ স্টুডিও'],
             answers: {
                 en: "Forma Math Studio is Farhan's interactive math project, featuring a scientific calculator and visual tools for graphs, algebra, geometry, calculus, statistics, matrices, and number/unit conversions. It is built with HTML, CSS, and JavaScript. <a href=\"https://farhan2580.github.io/forma-math-studio/\" target=\"_blank\" rel=\"noopener noreferrer\">Open the live project</a> or <a href=\"https://github.com/Farhan2580/forma-math-studio\" target=\"_blank\" rel=\"noopener noreferrer\">view its GitHub repository</a>.",
-                bn: "Forma Math Studio Farhan-à¦à¦° interactive math projectà¥¤ à¦à¦¤à§‡ scientific calculator à¦à¦¬à¦‚ graph, algebra, geometry, calculus, statistics, matrix à¦“ number/unit conversion-à¦à¦° visual tools à¦†à¦›à§‡à¥¤ à¦à¦Ÿà¦¿ HTML, CSS à¦“ JavaScript à¦¦à¦¿à§Ÿà§‡ à¦¤à§ˆà¦°à¦¿à¥¤ <a href=\"https://farhan2580.github.io/forma-math-studio/\" target=\"_blank\" rel=\"noopener noreferrer\">Live project à¦¦à§‡à¦–à§à¦¨</a> à¦…à¦¥à¦¬à¦¾ <a href=\"https://github.com/Farhan2580/forma-math-studio\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub repository à¦¦à§‡à¦–à§à¦¨</a>à¥¤",
+                bn: "Forma Math Studio Farhan-এর interactive math project। এতে scientific calculator এবং graph, algebra, geometry, calculus, statistics, matrix ও number/unit conversion-এর visual tools আছে। এটি HTML, CSS ও JavaScript দিয়ে তৈরি। <a href=\"https://farhan2580.github.io/forma-math-studio/\" target=\"_blank\" rel=\"noopener noreferrer\">Live project দেখুন</a> অথবা <a href=\"https://github.com/Farhan2580/forma-math-studio\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub repository দেখুন</a>।",
                 banglish: "Forma Math Studio Farhan-er interactive math project. Ete scientific calculator ebong graph, algebra, geometry, calculus, statistics, matrix o number/unit conversion-er visual tools ache. Eti HTML, CSS o JavaScript diye toiri. <a href=\"https://farhan2580.github.io/forma-math-studio/\" target=\"_blank\" rel=\"noopener noreferrer\">Live project dekhun</a> ba <a href=\"https://github.com/Farhan2580/forma-math-studio\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub repository dekhun</a>."
             }
         },
         {
             id: 'game',
-            keywords: ['catch the egg', 'egg game', 'graphics game', 'iggraphics', 'ig game', 'game project', 'à¦—à§‡à¦®', 'à¦•à§à¦¯à¦¾à¦š à¦¦à§à¦¯ à¦à¦—'],
+            keywords: ['catch the egg', 'egg game', 'graphics game', 'iggraphics', 'ig game', 'game project', 'গেম', 'ক্যাচ দ্য এগ'],
             answers: {
                 en: "Catch the Egg is listed as a 2D game made with C++ and the iGraphics library. <a href=\"https://github.com/shifat21201013/graphicslab-final.git\" target=\"_blank\" rel=\"noopener noreferrer\">View its GitHub repository</a>.",
-                bn: "Catch the Egg à¦¹à¦²à§‹ C++ à¦“ iGraphics library à¦¦à¦¿à§Ÿà§‡ à¦¤à§ˆà¦°à¦¿ 2D gameà¥¤ <a href=\"https://github.com/shifat21201013/graphicslab-final.git\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub repository à¦¦à§‡à¦–à§à¦¨</a>à¥¤",
+                bn: "Catch the Egg হলো C++ ও iGraphics library দিয়ে তৈরি 2D game। <a href=\"https://github.com/shifat21201013/graphicslab-final.git\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub repository দেখুন</a>।",
                 banglish: "Catch the Egg holo C++ o iGraphics library diye toiri 2D game. <a href=\"https://github.com/shifat21201013/graphicslab-final.git\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub repository dekhun</a>."
             }
         },
         {
+            id: 'haven',
+            keywords: ['roadside haven', 'road side haven', 'roadside', 'haven', 'havenrode', 'unity', 'unity game', 'motel', 'motel game', 'driving game', 'car game', 'game', 'games', 'রোডসাইড', 'হ্যাভেন', 'ইউনিটি', 'গেম'],
+            answers: {
+                en: "Roadside Haven is a Unity 6 game prototype: you run a roadside motel, explore the town on foot and drive a car. It plays in desktop and Android browsers. <a href=\"https://farhan2580.github.io/Road_side_Haven/\" target=\"_blank\" rel=\"noopener noreferrer\">Play the demo</a> or <a href=\"https://github.com/Farhan2580/Road_side_Haven\" target=\"_blank\" rel=\"noopener noreferrer\">view the GitHub repository</a>.",
+                bn: "Roadside Haven হলো Unity 6-এ তৈরি একটি game prototype। এতে roadside motel চালানো, হেঁটে শহর ঘোরা আর গাড়ি চালানো যায়। Desktop ও Android browser-এ খেলা যায়। <a href=\"https://farhan2580.github.io/Road_side_Haven/\" target=\"_blank\" rel=\"noopener noreferrer\">Demo খেলুন</a> অথবা <a href=\"https://github.com/Farhan2580/Road_side_Haven\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub repository দেখুন</a>।",
+                banglish: "Roadside Haven holo Unity 6-e toiri ekta game prototype. Ekhane roadside motel chalano, hete shohor ghora ar gari chalano jay. Desktop o Android browser-e khela jay. <a href=\"https://farhan2580.github.io/Road_side_Haven/\" target=\"_blank\" rel=\"noopener noreferrer\">Demo khelun</a> ba <a href=\"https://github.com/Farhan2580/Road_side_Haven\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub repository dekhun</a>."
+            }
+        },
+        {
             id: 'thesis',
-            keywords: ['thesis', 'research', 'sleep stage', 'sleep classification', 'sleep edf', 'eeg', 'deep learning project', 'à¦¥à¦¿à¦¸à¦¿à¦¸', 'à¦—à¦¬à§‡à¦·à¦£à¦¾', 'à¦°à¦¿à¦¸à¦¾à¦°à§à¦š'],
+            keywords: ['thesis', 'research', 'sleep stage', 'sleep classification', 'sleep edf', 'eeg', 'deep learning project', 'থিসিস', 'গবেষণা', 'রিসার্চ'],
             answers: {
                 en: "The thesis is titled Sleep Stage Classification. The portfolio describes it as deep-learning research using Python and EEG data, supervised by Md. Mahedi Hassan, and lists an A+ grade. <a href=\"https://github.com/Farhan2580/Sleep-EDF-Thesis.git\" target=\"_blank\" rel=\"noopener noreferrer\">View the source repository</a>.",
-                bn: "à¦¥à¦¿à¦¸à¦¿à¦¸à§‡à¦° à¦¨à¦¾à¦® Sleep Stage Classificationà¥¤ Portfolio à¦…à¦¨à§à¦¯à¦¾à§Ÿà§€ à¦à¦Ÿà¦¿ Python à¦“ EEG data à¦¦à¦¿à§Ÿà§‡ à¦•à¦°à¦¾ deep-learning research, supervisor Md. Mahedi Hassan; à¦¸à§‡à¦–à¦¾à¦¨à§‡ A+ grade à¦‰à¦²à§à¦²à§‡à¦– à¦†à¦›à§‡à¥¤ <a href=\"https://github.com/Farhan2580/Sleep-EDF-Thesis.git\" target=\"_blank\" rel=\"noopener noreferrer\">Source repository à¦¦à§‡à¦–à§à¦¨</a>à¥¤",
+                bn: "থিসিসের নাম Sleep Stage Classification। Portfolio অনুযায়ী এটি Python ও EEG data দিয়ে করা deep-learning research, supervisor Md. Mahedi Hassan; সেখানে A+ grade উল্লেখ আছে। <a href=\"https://github.com/Farhan2580/Sleep-EDF-Thesis.git\" target=\"_blank\" rel=\"noopener noreferrer\">Source repository দেখুন</a>।",
                 banglish: "Thesis-er nam Sleep Stage Classification. Portfolio onujayi eti Python o EEG data diye kora deep-learning research, supervisor Md. Mahedi Hassan; ekhane A+ grade ullekh ache. <a href=\"https://github.com/Farhan2580/Sleep-EDF-Thesis.git\" target=\"_blank\" rel=\"noopener noreferrer\">Source repository dekhun</a>."
             }
         },
         {
             id: 'education',
-            keywords: ['education', 'study', 'studies', 'university', 'college', 'school', 'degree', 'bsc', 'b.sc', 'cse', 'uap', 'hsc', 'ssc', 'academic', 'porashona', 'kothay pore', 'kon varsity', 'à¦•à§‹à¦¥à¦¾à§Ÿ à¦ªà§œà§‡', 'à¦•à§‹à¦¥à¦¾à¦¯à¦¼ à¦ªà¦¡à¦¼à§‡', 'à¦ªà§œà¦¾à¦¶à§‹à¦¨à¦¾', 'à¦ªà¦¡à¦¼à¦¾à¦¶à§‹à¦¨à¦¾', 'à¦¬à¦¿à¦¶à§à¦¬à¦¬à¦¿à¦¦à§à¦¯à¦¾à¦²à§Ÿ', 'à¦¬à¦¿à¦¶à§à¦¬à¦¬à¦¿à¦¦à§à¦¯à¦¾à¦²à¦¯à¦¼', 'à¦¶à¦¿à¦•à§à¦·à¦¾', 'à¦¡à¦¿à¦—à§à¦°à¦¿', 'à¦à¦‡à¦šà¦à¦¸à¦¸à¦¿', 'à¦à¦¸à¦à¦¸à¦¸à¦¿'],
+            keywords: ['education', 'study', 'studies', 'university', 'college', 'school', 'degree', 'bsc', 'b.sc', 'cse', 'uap', 'hsc', 'ssc', 'academic', 'porashona', 'kothay pore', 'kon varsity', 'কোথায় পড়ে', 'কোথায় পড়ে', 'পড়াশোনা', 'পড়াশোনা', 'বিশ্ববিদ্যালয়', 'বিশ্ববিদ্যালয়', 'শিক্ষা', 'ডিগ্রি', 'এইচএসসি', 'এসএসসি'],
             answers: {
                 en: "Farhan completed his B.Sc. in Computer Science and Engineering at the University of Asia Pacific (UAP). His earlier education includes HSC at Monipur College (2018–2020) and SSC at Kalamridha High School (2013–2018).",
                 bn: "Farhan University of Asia Pacific (UAP) থেকে Computer Science and Engineering-এ B.Sc. সম্পন্ন করেছেন। এর আগে তিনি Monipur College থেকে HSC (2018–2020) এবং Kalamridha High School থেকে SSC (2013–2018) সম্পন্ন করেছেন।",
@@ -590,64 +606,64 @@
         },
         {
             id: 'grades',
-            keywords: ['grade', 'grades', 'gpa', 'cgpa', 'result', 'results', 'marks', 'score', 'academic result', 'à¦°à§‡à¦œà¦¾à¦²à§à¦Ÿ', 'à¦«à¦²à¦¾à¦«à¦²', 'à¦œà¦¿à¦ªà¦¿à¦', 'à¦—à§à¦°à§‡à¦¡', 'à¦¨à¦®à§à¦¬à¦°'],
+            keywords: ['grade', 'grades', 'gpa', 'cgpa', 'result', 'results', 'marks', 'score', 'academic result', 'রেজাল্ট', 'ফলাফল', 'জিপিএ', 'গ্রেড', 'নম্বর'],
             answers: {
                 en: "The grades shown on the portfolio are: B.Sc. CSE 3.14 (78.5%), HSC 4.83 (96.6%), SSC 4.89 (97.8%), and an A+ for the Sleep Stage Classification thesis.",
-                bn: "Portfolio-à¦¤à§‡ à¦¦à§‡à¦“à§Ÿà¦¾ à¦«à¦²à¦¾à¦«à¦²: B.Sc. CSE 3.14 (78.5%), HSC 4.83 (96.6%), SSC 4.89 (97.8%) à¦à¦¬à¦‚ Sleep Stage Classification thesis-à¦ A+à¥¤",
+                bn: "Portfolio-তে দেওয়া ফলাফল: B.Sc. CSE 3.14 (78.5%), HSC 4.83 (96.6%), SSC 4.89 (97.8%) এবং Sleep Stage Classification thesis-এ A+।",
                 banglish: "Portfolio-te deya result: B.Sc. CSE 3.14 (78.5%), HSC 4.83 (96.6%), SSC 4.89 (97.8%), ar Sleep Stage Classification thesis-e A+."
             }
         },
         {
             id: 'contact',
-            keywords: ['contact', 'email', 'e-mail', 'phone', 'number', 'whatsapp', 'hire', 'reach him', 'get in touch', 'à¦¯à§‹à¦—à¦¾à¦¯à§‹à¦—', 'à¦‡à¦®à§‡à¦‡à¦²', 'à¦‡-à¦®à§‡à¦‡à¦²', 'à¦«à§‹à¦¨', 'à¦¨à¦¾à¦®à§à¦¬à¦¾à¦°', 'à¦¨à¦®à§à¦¬à¦°', 'à¦¹à§‹à§Ÿà¦¾à¦Ÿà¦¸à¦…à§à¦¯à¦¾à¦ª', 'à¦¹à§‹à¦¯à¦¼à¦¾à¦Ÿà¦¸à¦…à§à¦¯à¦¾à¦ª', 'à¦•à§€à¦­à¦¾à¦¬à§‡ à¦ªà¦¾à¦¬'],
+            keywords: ['contact', 'email', 'e-mail', 'phone', 'number', 'whatsapp', 'hire', 'reach him', 'get in touch', 'যোগাযোগ', 'ইমেইল', 'ই-মেইল', 'ফোন', 'নাম্বার', 'নম্বর', 'হোয়াটসঅ্যাপ', 'হোয়াটসঅ্যাপ', 'কীভাবে পাব'],
             answers: {
                 en: "You can contact Farhan by email at <a href=\"mailto:labibf2580@gmail.com\">labibf2580@gmail.com</a> or on <a href=\"https://wa.me/8801300972969\" target=\"_blank\" rel=\"noopener noreferrer\">WhatsApp at +880 1300-972969</a>.",
-                bn: "Farhan-à¦à¦° à¦¸à¦™à§à¦—à§‡ <a href=\"mailto:labibf2580@gmail.com\">labibf2580@gmail.com</a> à¦‡à¦®à§‡à¦‡à¦²à§‡ à¦…à¦¥à¦¬à¦¾ <a href=\"https://wa.me/8801300972969\" target=\"_blank\" rel=\"noopener noreferrer\">WhatsApp (+880 1300-972969)</a>-à¦ à¦¯à§‹à¦—à¦¾à¦¯à§‹à¦— à¦•à¦°à¦¤à§‡ à¦ªà¦¾à¦°à§‡à¦¨à¥¤",
+                bn: "Farhan-এর সঙ্গে <a href=\"mailto:labibf2580@gmail.com\">labibf2580@gmail.com</a> ইমেইলে অথবা <a href=\"https://wa.me/8801300972969\" target=\"_blank\" rel=\"noopener noreferrer\">WhatsApp (+880 1300-972969)</a>-এ যোগাযোগ করতে পারেন।",
                 banglish: "Farhan-er sathe <a href=\"mailto:labibf2580@gmail.com\">labibf2580@gmail.com</a> email-e ba <a href=\"https://wa.me/8801300972969\" target=\"_blank\" rel=\"noopener noreferrer\">WhatsApp-e (+880 1300-972969)</a> jogajog korte paren."
             }
         },
         {
             id: 'location',
-            keywords: ['location', 'where does he live', 'where is he', 'address', 'city', 'country', 'kothay thake', 'kothay thaken', 'kothay ache', 'à¦•à§‹à¦¥à¦¾à§Ÿ à¦¥à¦¾à¦•à§‡', 'à¦•à§‹à¦¥à¦¾à¦¯à¦¼ à¦¥à¦¾à¦•à§‡', 'à¦ à¦¿à¦•à¦¾à¦¨à¦¾', 'à¦•à§‹à¦¨ à¦¦à§‡à¦¶à§‡', 'à¦²à§‹à¦•à§‡à¦¶à¦¨'],
+            keywords: ['location', 'where does he live', 'where is he', 'address', 'city', 'country', 'kothay thake', 'kothay thaken', 'kothay ache', 'কোথায় থাকে', 'কোথায় থাকে', 'ঠিকানা', 'কোন দেশে', 'লোকেশন'],
             answers: {
                 en: "The portfolio lists Farhan's location as Dhaka, Bangladesh.",
-                bn: "Portfolio-à¦¤à§‡ Farhan-à¦à¦° à¦…à¦¬à¦¸à§à¦¥à¦¾à¦¨ Dhaka, Bangladesh à¦¦à§‡à¦“à§Ÿà¦¾ à¦†à¦›à§‡à¥¤",
+                bn: "Portfolio-তে Farhan-এর অবস্থান Dhaka, Bangladesh দেওয়া আছে।",
                 banglish: "Portfolio-te Farhan-er location Dhaka, Bangladesh deya ache."
             }
         },
         {
             id: 'cv',
-            keywords: ['cv', 'resume', 'curriculum vitae', 'download cv', 'download resume', 'à¦°à¦¿à¦œà¦¿à¦‰à¦®à§‡', 'à¦œà§€à¦¬à¦¨à¦¬à§ƒà¦¤à§à¦¤à¦¾à¦¨à§à¦¤'],
+            keywords: ['cv', 'resume', 'curriculum vitae', 'download cv', 'download resume', 'রিজিউমে', 'জীবনবৃত্তান্ত'],
             answers: {
                 en: "You can <a href=\"images/my-resume.pdf\" download>download Farhan's CV here</a>.",
-                bn: "<a href=\"images/my-resume.pdf\" download>à¦à¦–à¦¾à¦¨ à¦¥à§‡à¦•à§‡ Farhan-à¦à¦° CV download à¦•à¦°à§à¦¨</a>à¥¤",
+                bn: "<a href=\"images/my-resume.pdf\" download>এখান থেকে Farhan-এর CV download করুন</a>।",
                 banglish: "<a href=\"images/my-resume.pdf\" download>Ekhane Farhan-er CV download korun</a>."
             }
         },
         {
             id: 'availability',
-            keywords: ['available', 'availability', 'open to work', 'looking for work', 'job', 'internship', 'freelance', 'work together', 'collaborate', 'à¦šà¦¾à¦•à¦°à¦¿', 'à¦‡à¦¨à§à¦Ÿà¦¾à¦°à§à¦¨à¦¶à¦¿à¦ª', 'à¦•à¦¾à¦œ à¦•à¦°à¦¤à§‡', 'à¦•à¦¾à¦œà§‡à¦° à¦œà¦¨à§à¦¯', 'à¦à¦•à¦¸à¦¾à¦¥à§‡ à¦•à¦¾à¦œ'],
+            keywords: ['available', 'availability', 'open to work', 'looking for work', 'job', 'internship', 'freelance', 'work together', 'collaborate', 'চাকরি', 'ইন্টার্নশিপ', 'কাজ করতে', 'কাজের জন্য', 'একসাথে কাজ'],
             answers: {
-                en: "The About section currently marks Farhan as â€œAvailable for Work.â€ For opportunities, contact him by email at <a href=\"mailto:labibf2580@gmail.com\">labibf2580@gmail.com</a>. The portfolio doesn't specify a preferred role or work arrangement.",
-                bn: "About section-à¦ Farhan-à¦•à§‡ à¦¬à¦°à§à¦¤à¦®à¦¾à¦¨à§‡ â€œAvailable for Workâ€ à¦¹à¦¿à¦¸à§‡à¦¬à§‡ à¦¦à§‡à¦–à¦¾à¦¨à§‹ à¦¹à§Ÿà§‡à¦›à§‡à¥¤ à¦¸à§à¦¯à§‹à¦— à¦¨à¦¿à§Ÿà§‡ <a href=\"mailto:labibf2580@gmail.com\">labibf2580@gmail.com</a>-à¦ à¦¯à§‹à¦—à¦¾à¦¯à§‹à¦— à¦•à¦°à¦¤à§‡ à¦ªà¦¾à¦°à§‡à¦¨à¥¤ à¦ªà¦›à¦¨à§à¦¦à§‡à¦° role à¦¬à¦¾ à¦•à¦¾à¦œà§‡à¦° à¦§à¦°à¦¨ portfolio-à¦¤à§‡ à¦‰à¦²à§à¦²à§‡à¦– à¦¨à§‡à¦‡à¥¤",
-                banglish: "About section-e Farhan-ke ekhon â€œAvailable for Workâ€ dekhano hoyeche. Sujog niye <a href=\"mailto:labibf2580@gmail.com\">labibf2580@gmail.com</a>-e jogajog korun. Pochonder role ba kajer dhoron portfolio-te ullekh nei."
+                en: "The About section currently marks Farhan as “Available for Work.” For opportunities, contact him by email at <a href=\"mailto:labibf2580@gmail.com\">labibf2580@gmail.com</a>. The portfolio doesn't specify a preferred role or work arrangement.",
+                bn: "About section-এ Farhan-কে বর্তমানে “Available for Work” হিসেবে দেখানো হয়েছে। সুযোগ নিয়ে <a href=\"mailto:labibf2580@gmail.com\">labibf2580@gmail.com</a>-এ যোগাযোগ করতে পারেন। পছন্দের role বা কাজের ধরন portfolio-তে উল্লেখ নেই।",
+                banglish: "About section-e Farhan-ke ekhon “Available for Work” dekhano hoyeche. Sujog niye <a href=\"mailto:labibf2580@gmail.com\">labibf2580@gmail.com</a>-e jogajog korun. Pochonder role ba kajer dhoron portfolio-te ullekh nei."
             }
         },
         {
             id: 'experience',
-            keywords: ['experience', 'work history', 'employment history', 'professional background', 'company', 'à¦•à¦¾à¦œà§‡à¦° à¦…à¦­à¦¿à¦œà§à¦žà¦¤à¦¾', 'à¦…à¦­à¦¿à¦œà§à¦žà¦¤à¦¾', 'à¦•à§‹à¦¨ à¦•à§‹à¦®à§à¦ªà¦¾à¦¨à¦¿'],
+            keywords: ['experience', 'work history', 'employment history', 'professional background', 'company', 'কাজের অভিজ্ঞতা', 'অভিজ্ঞতা', 'কোন কোম্পানি'],
             answers: {
                 en: "This portfolio doesn't list formal employment history. It does show academic work, a thesis, and software projects. Contact Farhan for more details.",
-                bn: "à¦à¦‡ portfolio-à¦¤à§‡ formal à¦šà¦¾à¦•à¦°à¦¿à¦° à¦…à¦­à¦¿à¦œà§à¦žà¦¤à¦¾à¦° à¦¤à¦¥à§à¦¯ à¦¨à§‡à¦‡à¥¤ à¦¤à¦¬à§‡ academic à¦•à¦¾à¦œ, thesis à¦à¦¬à¦‚ software project à¦†à¦›à§‡à¥¤ à¦†à¦°à¦“ à¦œà¦¾à¦¨à¦¤à§‡ Farhan-à¦à¦° à¦¸à¦™à§à¦—à§‡ à¦¯à§‹à¦—à¦¾à¦¯à§‹à¦— à¦•à¦°à§à¦¨à¥¤",
+                bn: "এই portfolio-তে formal চাকরির অভিজ্ঞতার তথ্য নেই। তবে academic কাজ, thesis এবং software project আছে। আরও জানতে Farhan-এর সঙ্গে যোগাযোগ করুন।",
                 banglish: "Ei portfolio-te formal chakrir oviggotar tothyo nei. Tobe academic kaj, thesis ebong software project ache. Bistarito jante Farhan-er sathe jogajog korun."
             }
         },
         {
             id: 'social',
-            keywords: ['social media', 'social link', 'social profile', 'facebook', 'instagram', 'github profile', 'github account', 'github link', 'à¦—à¦¿à¦Ÿà¦¹à¦¾à¦¬ à¦ªà§à¦°à§‹à¦«à¦¾à¦‡à¦²', 'à¦¸à§‹à¦¶à§à¦¯à¦¾à¦² à¦®à¦¿à¦¡à¦¿à§Ÿà¦¾', 'à¦¸à§‹à¦¶à§à¦¯à¦¾à¦² à¦®à¦¿à¦¡à¦¿à¦¯à¦¼à¦¾', 'à¦«à§‡à¦¸à¦¬à§à¦•', 'à¦‡à¦¨à¦¸à§à¦Ÿà¦¾à¦—à§à¦°à¦¾à¦®'],
+            keywords: ['social media', 'social link', 'social profile', 'facebook', 'instagram', 'github profile', 'github account', 'github link', 'গিটহাব প্রোফাইল', 'সোশ্যাল মিডিয়া', 'সোশ্যাল মিডিয়া', 'ফেসবুক', 'ইনস্টাগ্রাম'],
             answers: {
                 en: "Farhan's profiles: <a href=\"https://github.com/Farhan2580\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub</a>, <a href=\"https://www.facebook.com/profile.php?id=100075093945830\" target=\"_blank\" rel=\"noopener noreferrer\">Facebook</a>, and <a href=\"https://www.instagram.com/lab.ib2580\" target=\"_blank\" rel=\"noopener noreferrer\">Instagram</a>.",
-                bn: "Farhan-à¦à¦° profile: <a href=\"https://github.com/Farhan2580\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub</a>, <a href=\"https://www.facebook.com/profile.php?id=100075093945830\" target=\"_blank\" rel=\"noopener noreferrer\">Facebook</a> à¦“ <a href=\"https://www.instagram.com/lab.ib2580\" target=\"_blank\" rel=\"noopener noreferrer\">Instagram</a>à¥¤",
+                bn: "Farhan-এর profile: <a href=\"https://github.com/Farhan2580\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub</a>, <a href=\"https://www.facebook.com/profile.php?id=100075093945830\" target=\"_blank\" rel=\"noopener noreferrer\">Facebook</a> ও <a href=\"https://www.instagram.com/lab.ib2580\" target=\"_blank\" rel=\"noopener noreferrer\">Instagram</a>।",
                 banglish: "Farhan-er profile: <a href=\"https://github.com/Farhan2580\" target=\"_blank\" rel=\"noopener noreferrer\">GitHub</a>, <a href=\"https://www.facebook.com/profile.php?id=100075093945830\" target=\"_blank\" rel=\"noopener noreferrer\">Facebook</a> ebong <a href=\"https://www.instagram.com/lab.ib2580\" target=\"_blank\" rel=\"noopener noreferrer\">Instagram</a>."
             }
         }
@@ -656,7 +672,7 @@
     function normalizeQuery(value) {
         return value
             .toLocaleLowerCase()
-            .replace(/[â€™']/g, '')
+            .replace(/[’']/g, '')
             .replace(/[^\p{L}\p{N}+#.]+/gu, ' ')
             .trim()
             .replace(/\s+/g, ' ');
@@ -722,7 +738,7 @@
         if (matchedTopics.length === 0) {
             const fallbacks = {
                 en: "I don't have reliable information about that in this portfolio, so I don't want to guess. Ask me about Farhan's skills, projects, education, grades, CV, availability, or contact details.",
-                bn: "à¦à¦‡ portfolio-à¦¤à§‡ à¦ à¦¬à¦¿à¦·à§Ÿà§‡ à¦¨à¦¿à¦°à§à¦­à¦°à¦¯à§‹à¦—à§à¦¯ à¦¤à¦¥à§à¦¯ à¦¨à§‡à¦‡, à¦¤à¦¾à¦‡ à¦…à¦¨à§à¦®à¦¾à¦¨ à¦•à¦°à§‡ à¦¬à¦²à¦›à¦¿ à¦¨à¦¾à¥¤ Farhan-à¦à¦° à¦¦à¦•à§à¦·à¦¤à¦¾, project, à¦ªà§œà¦¾à¦¶à§‹à¦¨à¦¾, à¦«à¦²à¦¾à¦«à¦², CV, à¦•à¦¾à¦œà§‡à¦° availability à¦¬à¦¾ à¦¯à§‹à¦—à¦¾à¦¯à§‹à¦— à¦¨à¦¿à§Ÿà§‡ à¦ªà§à¦°à¦¶à§à¦¨ à¦•à¦°à§à¦¨à¥¤",
+                bn: "এই portfolio-তে এ বিষয়ে নির্ভরযোগ্য তথ্য নেই, তাই অনুমান করে বলছি না। Farhan-এর দক্ষতা, project, পড়াশোনা, ফলাফল, CV, কাজের availability বা যোগাযোগ নিয়ে প্রশ্ন করুন।",
                 banglish: "Ei portfolio-te ei bishoye nishchit tothyo nei, tai guess korchi na. Farhan-er skills, project, porashona, result, CV, availability ba contact niye jiggesh korun."
             };
             return fallbacks[language];
@@ -1770,16 +1786,31 @@
 
                 <article class="glass-card-v9 project-show-card project-forma">
                     <div class="project-media">
-                        <video muted loop playsinline preload="none" poster="images/projects/forma-poster.jpg" aria-label="Screen recording of Forma Math Studio: the home screen, the trigonometry unit circle, a graph and a geometry lesson">
-                            <source src="images/projects/forma.mp4" type="video/mp4">
-                        </video>
-                        <button type="button" class="media-toggle" aria-label="Play clip"><i class="fa fa-play" aria-hidden="true"></i></button>
+                        <div class="media-bar">
+                            <span class="media-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                            <span class="media-address"><i class="fa fa-lock" aria-hidden="true"></i><span>farhan2580.github.io/forma-math-studio</span></span>
+                            <span class="media-live"><span class="pulse-dot" aria-hidden="true"></span>Live</span>
+                        </div>
+                        <div class="media-screen">
+                            <video muted loop playsinline preload="none" poster="images/projects/forma-poster.jpg" aria-label="Screen recording of Forma Math Studio: the home screen, the trigonometry unit circle, a graph and a geometry lesson">
+                                <source src="images/projects/forma.mp4" type="video/mp4">
+                            </video>
+                            <div class="media-controls">
+                                <button type="button" class="media-btn media-expand" aria-label="Watch Forma Math Studio clip larger"><i class="fa fa-expand" aria-hidden="true"></i></button>
+                                <button type="button" class="media-btn media-toggle" aria-label="Play clip"><i class="fa fa-play" aria-hidden="true"></i></button>
+                            </div>
+                        </div>
                     </div>
                     <div class="card-header-v9">
                         <i class="fa fa-calculator header-icon" aria-hidden="true"></i>
                         <h3>Forma Math Studio</h3>
                     </div>
-                    <p class="project-show-text">A scientific calculator with visual labs for graphs, trigonometry, geometry, algebra, calculus and statistics. Works in English and Bangla.</p>
+                    <p class="project-show-text">A scientific calculator with visual math labs. Works in English and Bangla.</p>
+                    <ul class="project-show-features">
+                        <li><i class="fa fa-check" aria-hidden="true"></i>18 tools, from fractions to matrices</li>
+                        <li><i class="fa fa-check" aria-hidden="true"></i>Step-by-step visual explanations</li>
+                        <li><i class="fa fa-check" aria-hidden="true"></i>Interactive 3D geometry</li>
+                    </ul>
                     <div class="project-show-tags">
                         <span><i class="fa fa-code" aria-hidden="true"></i> JavaScript</span>
                         <span><i class="fa fa-cube" aria-hidden="true"></i> Three.js</span>
@@ -1795,16 +1826,31 @@
 
                 <article class="glass-card-v9 project-show-card project-haven">
                     <div class="project-media">
-                        <video muted loop playsinline preload="none" poster="images/projects/haven-poster.jpg" aria-label="Roadside Haven gameplay: the motel reception, driving through town and the title screen">
-                            <source src="images/projects/haven.mp4" type="video/mp4">
-                        </video>
-                        <button type="button" class="media-toggle" aria-label="Play clip"><i class="fa fa-play" aria-hidden="true"></i></button>
+                        <div class="media-bar is-dark">
+                            <span class="media-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                            <span class="media-address"><i class="fa fa-gamepad" aria-hidden="true"></i><span>farhan2580.github.io/Road_side_Haven</span></span>
+                            <span class="media-live"><span class="pulse-dot" aria-hidden="true"></span>Live</span>
+                        </div>
+                        <div class="media-screen">
+                            <video muted loop playsinline preload="none" poster="images/projects/haven-poster.jpg" aria-label="Roadside Haven gameplay: the motel reception, driving through town and the title screen">
+                                <source src="images/projects/haven.mp4" type="video/mp4">
+                            </video>
+                            <div class="media-controls">
+                                <button type="button" class="media-btn media-expand" aria-label="Watch Roadside Haven clip larger"><i class="fa fa-expand" aria-hidden="true"></i></button>
+                                <button type="button" class="media-btn media-toggle" aria-label="Play clip"><i class="fa fa-play" aria-hidden="true"></i></button>
+                            </div>
+                        </div>
                     </div>
                     <div class="card-header-v9">
                         <i class="fa fa-car header-icon" aria-hidden="true"></i>
                         <h3>Roadside Haven</h3>
                     </div>
-                    <p class="project-show-text">A Unity game prototype: run a roadside motel, explore the town on foot and drive around. Plays in desktop and Android browsers.</p>
+                    <p class="project-show-text">A Unity game prototype about running a roadside motel. Plays in desktop and Android browsers.</p>
+                    <ul class="project-show-features">
+                        <li><i class="fa fa-check" aria-hidden="true"></i>Manage rooms, guests and coins</li>
+                        <li><i class="fa fa-check" aria-hidden="true"></i>Explore on foot or drive a car</li>
+                        <li><i class="fa fa-check" aria-hidden="true"></i>Touch controls for Android phones</li>
+                    </ul>
                     <div class="project-show-tags">
                         <span><i class="fa fa-gamepad" aria-hidden="true"></i> Unity 6</span>
                         <span><i class="fa fa-code" aria-hidden="true"></i> C#</span>
@@ -1821,16 +1867,31 @@
 
                 <article class="glass-card-v9 project-show-card project-gadgetflow">
                     <div class="project-media">
-                        <video muted loop playsinline preload="none" poster="images/projects/gadgetflow-poster.jpg" aria-label="Screen recording of the GadgetFlow store: the 3D product showroom and the home page product sections">
-                            <source src="images/projects/gadgetflow.mp4" type="video/mp4">
-                        </video>
-                        <button type="button" class="media-toggle" aria-label="Play clip"><i class="fa fa-play" aria-hidden="true"></i></button>
+                        <div class="media-bar">
+                            <span class="media-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                            <span class="media-address"><i class="fa fa-lock" aria-hidden="true"></i><span>farhan-gadgetflow.onrender.com</span></span>
+                            <span class="media-live"><span class="pulse-dot" aria-hidden="true"></span>Live</span>
+                        </div>
+                        <div class="media-screen">
+                            <video muted loop playsinline preload="none" poster="images/projects/gadgetflow-poster.jpg" aria-label="Screen recording of the GadgetFlow store: the 3D product showroom and the home page product sections">
+                                <source src="images/projects/gadgetflow.mp4" type="video/mp4">
+                            </video>
+                            <div class="media-controls">
+                                <button type="button" class="media-btn media-expand" aria-label="Watch GadgetFlow clip larger"><i class="fa fa-expand" aria-hidden="true"></i></button>
+                                <button type="button" class="media-btn media-toggle" aria-label="Play clip"><i class="fa fa-play" aria-hidden="true"></i></button>
+                            </div>
+                        </div>
                     </div>
                     <div class="card-header-v9">
                         <i class="fa fa-shopping-bag header-icon" aria-hidden="true"></i>
                         <h3>GadgetFlow E-commerce</h3>
                     </div>
-                    <p class="project-show-text">A Django gadget store with a 3D product showroom, category filters, cart, product compare and a PC builder.</p>
+                    <p class="project-show-text">A Django gadget store with filters, cart, offers and pre-orders.</p>
+                    <ul class="project-show-features">
+                        <li><i class="fa fa-check" aria-hidden="true"></i>Spinning 3D product showroom</li>
+                        <li><i class="fa fa-check" aria-hidden="true"></i>PC builder with specification checks</li>
+                        <li><i class="fa fa-check" aria-hidden="true"></i>Compare up to 4 products</li>
+                    </ul>
                     <div class="project-show-tags">
                         <span><i class="fa fa-code" aria-hidden="true"></i> Django</span>
                         <span><i class="fa fa-terminal" aria-hidden="true"></i> Python</span>
@@ -1849,6 +1910,18 @@
             </div>
         </div>
     </div>
+
+    <dialog id="project-lightbox" aria-labelledby="project-lightbox-title">
+        <div class="lightbox-top">
+            <h3 id="project-lightbox-title"></h3>
+            <a class="btn-main-final primary lightbox-link" href="#" target="_blank" rel="noopener noreferrer" data-haptic="true">Live Demo</a>
+            <button type="button" class="lightbox-close" aria-label="Close video" autofocus><i class="fa fa-times" aria-hidden="true"></i></button>
+        </div>
+        <div class="project-media lightbox-frame">
+            <div class="lightbox-bar"></div>
+            <video controls muted loop playsinline disablepictureinpicture controlslist="nodownload noplaybackrate"></video>
+        </div>
+    </dialog>
 
     <style>
         #projects {
@@ -1897,22 +1970,63 @@
         #projects .project-haven { background: linear-gradient(145deg, #fff 70%, #eaf8f5); }
         #projects .project-gadgetflow { background: linear-gradient(145deg, #fff 70%, #fff1f4); }
 
+        #projects .project-forma { --card-accent: #6554c0; --card-tint: #efedff; }
+        #projects .project-haven { --card-accent: #168d82; --card-tint: #e3f6f2; }
+        #projects .project-gadgetflow { --card-accent: #d34b82; --card-tint: #ffeaf3; }
+
+        /* Video framed as a browser window */
         #projects .project-media {
             position: relative;
             isolation: isolate;
-            aspect-ratio: 16 / 10;
             margin-bottom: 24px;
             overflow: hidden;
+            border: 1px solid rgba(108, 89, 143, .14);
             border-radius: 14px;
             background: #15151d;
             box-shadow: 0 10px 24px rgba(40, 30, 70, .16);
         }
-        #projects .project-media video { display: block; width: 100%; height: 100%; max-width: none; object-fit: cover; }
-        #projects .media-toggle {
-            position: absolute;
-            right: 10px;
-            bottom: 10px;
-            z-index: 1;
+        #projects .media-bar {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            height: 30px;
+            padding: 0 10px;
+            border-bottom: 1px solid rgba(108, 89, 143, .12);
+            background: #f6f4fa;
+            font-family: 'Inter', sans-serif;
+        }
+        #projects .media-dots { display: flex; flex: none; gap: 5px; }
+        #projects .media-dots i { width: 8px; height: 8px; border-radius: 50%; background: #ff5f57; }
+        #projects .media-dots i:nth-child(2) { background: #febc2e; }
+        #projects .media-dots i:nth-child(3) { background: #28c840; }
+        #projects .media-address {
+            display: flex;
+            flex: 1;
+            align-items: center;
+            gap: 6px;
+            min-width: 0;
+            height: 19px;
+            padding: 0 9px;
+            border: 1px solid rgba(108, 89, 143, .12);
+            border-radius: 999px;
+            background: #fff;
+            color: #6b6680;
+            font-size: 1.05rem;
+            line-height: 1;
+        }
+        #projects .media-address i { flex: none; color: #2e9d6a; font-size: 1.05rem; }
+        #projects .media-address span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+        #projects .media-live { display: inline-flex; flex: none; align-items: center; gap: 5px; color: #1d8a58; font-size: 1.05rem; font-weight: 700; line-height: 1; }
+        #projects .media-live .pulse-dot { width: 7px; height: 7px; margin: 0; }
+        #projects .media-bar.is-dark { border-bottom-color: rgba(255,255,255,.08); background: #10201f; }
+        #projects .media-bar.is-dark .media-address { border-color: rgba(255,255,255,.1); background: rgba(255,255,255,.07); color: #c5d5d1; }
+        #projects .media-bar.is-dark .media-address i { color: #e0bb7e; }
+        #projects .media-bar.is-dark .media-live { color: #5fe0a5; }
+
+        #projects .media-screen { position: relative; aspect-ratio: 16 / 10; }
+        #projects .media-screen video { display: block; width: 100%; height: 100%; max-width: none; object-fit: cover; cursor: zoom-in; }
+        #projects .media-controls { position: absolute; right: 10px; bottom: 10px; z-index: 1; display: flex; gap: 8px; }
+        #projects .media-btn {
             display: grid;
             place-items: center;
             width: 36px;
@@ -1934,15 +2048,76 @@
             backdrop-filter: blur(6px);
             transition: background .25s ease, transform .25s ease;
         }
-        #projects .media-toggle:hover { background: #CC005F; transform: scale(1.06); }
-        #projects .media-toggle:focus-visible { outline: 2px solid #fff; outline-offset: 2px; box-shadow: 0 0 0 4px #CC005F; }
+        #projects .media-btn:hover { background: #CC005F; transform: scale(1.06); }
+        #projects .media-btn:focus-visible { outline: 2px solid #fff; outline-offset: 2px; box-shadow: 0 0 0 4px #CC005F; }
         #projects .media-toggle .fa-play { margin-left: 2px; }
 
         #projects .card-header-v9 { gap: 12px; margin-bottom: 16px; padding: 0 4px 14px; border-bottom: 1px solid rgba(108, 89, 143, .11); }
         #projects .header-icon { font-size: 2.6rem; background: linear-gradient(135deg, #ff4b2b, #cc005f 55%, #705cff); -webkit-background-clip: text; background-clip: text; color: transparent; }
-        #projects .card-header-v9 h3 { font-size: 2.1rem; letter-spacing: -.035em; }
+        #projects .card-header-v9 h3 { font-size: 1.95rem; letter-spacing: -.035em; }
 
-        #projects .project-show-text { margin: 0 4px 18px; color: #5a5670; font-size: 1.5rem; line-height: 1.75; }
+        #projects .project-show-text { margin: 0 4px 14px; color: #5a5670; font-size: 1.5rem; line-height: 1.75; }
+
+        #projects .project-show-features { display: grid; gap: 9px; margin: 0 4px 22px; padding: 0; list-style: none; }
+        #projects .project-show-features li { display: flex; align-items: flex-start; gap: 10px; margin: 0; padding: 0; color: #3d3950; font-size: 1.4rem; line-height: 1.5; }
+        #projects .project-show-features li i {
+            display: grid;
+            flex: none;
+            place-items: center;
+            width: 20px;
+            height: 20px;
+            margin-top: 1px;
+            border-radius: 50%;
+            background: var(--card-tint);
+            color: var(--card-accent);
+            font-size: 1rem;
+        }
+
+        /* Larger clip in a popup */
+        #project-lightbox {
+            width: min(1100px, 92vw, calc((100vh - 150px) * 1.6));
+            max-width: none;
+            max-height: none;
+            margin: auto;
+            padding: 0;
+            overflow: visible;
+            border: 0;
+            background: transparent;
+            color: #fff;
+        }
+        #project-lightbox::backdrop { background: rgba(12, 8, 22, .84); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
+        #project-lightbox[open] { animation: projectLightboxIn .4s cubic-bezier(.22, 1, .36, 1); }
+        @keyframes projectLightboxIn { from { opacity: 0; transform: translateY(16px) scale(.97); } to { opacity: 1; transform: none; } }
+        #project-lightbox .lightbox-top { display: flex; align-items: center; gap: 14px; margin-bottom: 14px; }
+        #project-lightbox h3 { flex: 1; min-width: 0; margin: 0; color: #fff; font-size: clamp(1.9rem, 2.4vw, 2.6rem); letter-spacing: -.035em; }
+        #project-lightbox .lightbox-close {
+            display: grid;
+            flex: none;
+            place-items: center;
+            width: 42px;
+            height: 42px;
+            margin: 0;
+            padding: 0;
+            border: 0;
+            border-radius: 50%;
+            background: #fff;
+            color: #222;
+            font-size: 16px;
+            line-height: 1;
+            letter-spacing: 0;
+            text-transform: none;
+            box-shadow: none;
+            cursor: pointer;
+            transition: background .25s ease, color .25s ease, transform .25s ease;
+        }
+        #project-lightbox .lightbox-close:hover { background: #CC005F; color: #fff; transform: rotate(90deg); }
+        #project-lightbox .lightbox-close:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+        #project-lightbox .lightbox-frame { margin: 0; border-color: rgba(255,255,255,.12); border-radius: 16px; box-shadow: 0 30px 80px rgba(0,0,0,.5); }
+        #project-lightbox .media-bar { height: 36px; gap: 12px; padding: 0 14px; }
+        #project-lightbox .media-dots i { width: 10px; height: 10px; }
+        #project-lightbox .media-address { height: 22px; font-size: 1.2rem; }
+        #project-lightbox .media-live { font-size: 1.2rem; }
+        #project-lightbox video { display: block; width: 100%; max-width: none; height: auto; aspect-ratio: 16 / 10; background: #000; }
 
         .project-show-tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 4px 24px; }
         .project-show-tags span {
@@ -1987,7 +2162,7 @@
             #projects .ambient-tilt:hover { transform: perspective(1000px) rotateX(var(--tilt-x, 0deg)) rotateY(var(--tilt-y, 0deg)) translateY(-7px); }
         }
 
-        @media screen and (max-width: 1023px) {
+        @media screen and (max-width: 1199px) {
             .project-show-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
             .project-show-grid > .project-show-card:last-child:nth-child(odd) { grid-column: 1 / -1; justify-self: center; width: calc(50% - 14px); }
         }
@@ -1995,16 +2170,22 @@
             #projects { padding: 80px 0 90px; }
             .project-show-grid { grid-template-columns: 1fr; gap: 24px; }
             .project-show-grid > .project-show-card:last-child:nth-child(odd) { width: auto; justify-self: stretch; }
+            #project-lightbox .lightbox-top { flex-wrap: wrap; gap: 10px 12px; }
+            #project-lightbox h3 { flex-basis: calc(100% - 56px); }
+            #project-lightbox .lightbox-close { order: 2; }
+            #project-lightbox .lightbox-link { order: 3; }
+            #project-lightbox .media-live { display: none; }
         }
         @media (prefers-reduced-motion: reduce) {
-            #projects .glass-card-v9, #projects .media-toggle { transition: none; }
-            #projects .glass-card-v9:hover, #projects .media-toggle:hover { transform: none; }
+            #projects .glass-card-v9, #projects .media-btn, #project-lightbox .lightbox-close { transition: none; }
+            #projects .glass-card-v9:hover, #projects .media-btn:hover, #project-lightbox .lightbox-close:hover { transform: none; }
+            #projects .pulse-dot, #project-lightbox[open] { animation: none; }
         }
     </style>
 
     <script>
         (() => {
-            const mediaBoxes = document.querySelectorAll('#projects .project-media');
+            const mediaBoxes = document.querySelectorAll('#projects .project-show-card .project-media');
             const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
 
             function showState(box, playing) {
@@ -2020,8 +2201,60 @@
                 if (attempt && attempt.catch) attempt.catch(() => showState(box, false));
             }
 
+            // Popup player
+            const lightbox = document.getElementById('project-lightbox');
+            const lightboxVideo = lightbox.querySelector('video');
+            const lightboxLink = lightbox.querySelector('.lightbox-link');
+            let activeBox = null;
+            let lastTrigger = null;
+
+            function openLightbox(box, trigger) {
+                if (typeof lightbox.showModal !== 'function') return;
+                const card = box.closest('.project-show-card');
+                const cardVideo = box.querySelector('video');
+                const demoLink = card.querySelector('.btn-main-final.primary');
+                const src = cardVideo.querySelector('source').getAttribute('src');
+
+                activeBox = box;
+                lastTrigger = trigger;
+                lightbox.querySelector('h3').textContent = card.querySelector('h3').textContent;
+                lightboxLink.href = demoLink.href;
+                lightboxLink.innerHTML = demoLink.innerHTML;
+                lightbox.querySelector('.lightbox-bar').replaceChildren(box.querySelector('.media-bar').cloneNode(true));
+                lightboxVideo.setAttribute('aria-label', cardVideo.getAttribute('aria-label'));
+                lightboxVideo.poster = cardVideo.poster;
+                if (lightboxVideo.getAttribute('src') !== src) lightboxVideo.src = src;
+                lightboxVideo.currentTime = cardVideo.currentTime || 0;
+                cardVideo.pause();
+
+                lightbox.showModal();
+                document.documentElement.style.overflow = 'hidden';
+                lightboxVideo.muted = true;
+                if (!reduceMotion.matches) {
+                    const attempt = lightboxVideo.play();
+                    if (attempt && attempt.catch) attempt.catch(() => {});
+                }
+            }
+
+            lightbox.addEventListener('close', () => {
+                lightboxVideo.pause();
+                document.documentElement.style.overflow = '';
+                if (activeBox) {
+                    const cardVideo = activeBox.querySelector('video');
+                    cardVideo.currentTime = lightboxVideo.currentTime || 0;
+                    if (!reduceMotion.matches && !activeBox.dataset.userPaused) playClip(activeBox);
+                }
+                activeBox = null;
+                if (lastTrigger) lastTrigger.focus();
+            });
+            lightbox.querySelector('.lightbox-close').addEventListener('click', () => lightbox.close());
+            lightbox.addEventListener('click', event => {
+                if (event.target === lightbox) lightbox.close();
+            });
+
             mediaBoxes.forEach(box => {
                 const video = box.querySelector('video');
+                const expand = box.querySelector('.media-expand');
                 video.addEventListener('play', () => showState(box, true));
                 video.addEventListener('pause', () => showState(box, false));
                 box.querySelector('.media-toggle').addEventListener('click', () => {
@@ -2033,6 +2266,8 @@
                         video.pause();
                     }
                 });
+                expand.addEventListener('click', () => openLightbox(box, expand));
+                video.addEventListener('click', () => openLightbox(box, expand));
             });
 
             if (!('IntersectionObserver' in window)) {
@@ -2045,6 +2280,7 @@
                 entries.forEach(entry => {
                     const box = entry.target;
                     const video = box.querySelector('video');
+                    if (box === activeBox) return;
                     if (entry.isIntersecting) {
                         if (!reduceMotion.matches && !box.dataset.userPaused) playClip(box);
                     } else if (!video.paused) {
@@ -2300,7 +2536,7 @@
 
 
 <div class="whatsapp-chat-container">
-    <div class="chat-bubble" id="chatBubble">
+    <div class="chat-bubble is-hidden" id="chatBubble">
         <p>Hey! Farhan here. How can I help you?</p>
         <button type="button" class="close-chat" onclick="toggleChat()" aria-label="Close chat greeting">&times;</button>
     </div>
@@ -2444,6 +2680,16 @@
             from { opacity: 0; transform: translateY(20px) scale(0.9); }
             to { opacity: 1; transform: translateY(0) scale(1); }
         }
+        .chat-bubble.is-hidden { display: none; }
+        @media screen and (max-width: 600px) {
+            .chat-bubble { max-width: 200px; padding: 12px 36px 12px 14px; }
+            .chat-bubble p { font-size: 13px; }
+            .whatsapp-btn { width: 56px; height: 56px; }
+            .whatsapp-btn img { width: 30px; height: 30px; }
+        }
+        @media (prefers-reduced-motion: reduce) {
+            .chat-bubble { animation: none; }
+        }
 
         /* Footer Styles */
         .footer-v11 {
@@ -2533,8 +2779,21 @@
 
     <script>
         function toggleChat() {
-            document.getElementById('chatBubble').style.display = 'none';
+            document.getElementById('chatBubble').classList.add('is-hidden');
         }
+
+        // Greet once per visit: appear after a short delay, then step aside on its own.
+        (() => {
+            const bubble = document.getElementById('chatBubble');
+            let seen = false;
+            try { seen = Boolean(sessionStorage.getItem('wa-greeting')); } catch (error) {}
+            if (seen) return;
+            setTimeout(() => {
+                bubble.classList.remove('is-hidden');
+                try { sessionStorage.setItem('wa-greeting', 'shown'); } catch (error) {}
+                setTimeout(() => bubble.classList.add('is-hidden'), 12000);
+            }, 6000);
+        })();
 
     </script>
 </footer>
