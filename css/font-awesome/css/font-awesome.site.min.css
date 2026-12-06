@@ -1,0 +1,60 @@
+/*!
+ *  Font Awesome 4.7.0 by @davegandy - http://fontawesome.io - @fontawesome
+ *  License - http://fontawesome.io/license (Font: SIL OFL 1.1, CSS: MIT License)
+ *
+ *  Only the icons this site uses. To add one, copy its rule from font-awesome.min.css.
+ */
+@font-face{font-family:'FontAwesome';src:url('../fonts/fontawesome-webfont.eot?v=4.7.0');src:url('../fonts/fontawesome-webfont.eot?#iefix&v=4.7.0') format('embedded-opentype'),url('../fonts/fontawesome-webfont.woff2?v=4.7.0') format('woff2'),url('../fonts/fontawesome-webfont.woff?v=4.7.0') format('woff'),url('../fonts/fontawesome-webfont.ttf?v=4.7.0') format('truetype'),url('../fonts/fontawesome-webfont.svg?v=4.7.0#fontawesomeregular') format('svg');font-weight:normal;font-style:normal}
+.fa{display:inline-block;font:normal normal normal 14px/1 FontAwesome;font-size:inherit;text-rendering:auto;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+.fa-envelope-o:before{content:"\f003"}
+.fa-check:before{content:"\f00c"}
+.fa-times:before{content:"\f00d"}
+.fa-signal:before{content:"\f012"}
+.fa-lock:before{content:"\f023"}
+.fa-volume-off:before{content:"\f026"}
+.fa-volume-up:before{content:"\f028"}
+.fa-book:before{content:"\f02d"}
+.fa-map-marker:before{content:"\f041"}
+.fa-play:before{content:"\f04b"}
+.fa-pause:before{content:"\f04c"}
+.fa-check-circle:before{content:"\f058"}
+.fa-info-circle:before{content:"\f05a"}
+.fa-crosshairs:before{content:"\f05b"}
+.fa-arrow-left:before{content:"\f060"}
+.fa-expand:before{content:"\f065"}
+.fa-exclamation-circle:before{content:"\f06a"}
+.fa-random:before{content:"\f074"}
+.fa-chevron-up:before{content:"\f077"}
+.fa-folder-open:before{content:"\f07c"}
+.fa-bar-chart:before{content:"\f080"}
+.fa-cogs:before{content:"\f085"}
+.fa-external-link:before{content:"\f08e"}
+.fa-facebook:before{content:"\f09a"}
+.fa-github:before{content:"\f09b"}
+.fa-globe:before{content:"\f0ac"}
+.fa-cloud:before{content:"\f0c2"}
+.fa-flask:before{content:"\f0c3"}
+.fa-magic:before{content:"\f0d0"}
+.fa-bolt:before{content:"\f0e7"}
+.fa-exchange:before{content:"\f0ec"}
+.fa-file-text-o:before{content:"\f0f6"}
+.fa-gamepad:before{content:"\f11b"}
+.fa-terminal:before{content:"\f120"}
+.fa-code:before{content:"\f121"}
+.fa-html5:before{content:"\f13b"}
+.fa-instagram:before{content:"\f16d"}
+.fa-sun-o:before{content:"\f185"}
+.fa-moon-o:before{content:"\f186"}
+.fa-graduation-cap:before{content:"\f19d"}
+.fa-cube:before{content:"\f1b2"}
+.fa-car:before{content:"\f1b9"}
+.fa-database:before{content:"\f1c0"}
+.fa-paper-plane:before{content:"\f1d8"}
+.fa-calculator:before{content:"\f1ec"}
+.fa-heartbeat:before{content:"\f21e"}
+.fa-whatsapp:before{content:"\f232"}
+.fa-shopping-bag:before{content:"\f290"}
+.fa-envelope-open:before{content:"\f2b6"}
+.fa-user-circle-o:before{content:"\f2be"}
+.fa-id-badge:before{content:"\f2c1"}
+.fa-microchip:before{content:"\f2db"}

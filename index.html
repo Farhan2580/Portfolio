@@ -19,9 +19,62 @@
    <meta name="twitter:card" content="summary_large_image">
    <meta name="twitter:image" content="https://farhan2580.github.io/Portfolio/images/share-banner.jpg">
    <link rel="canonical" href="https://farhan2580.github.io/Portfolio/">
-   <link rel="stylesheet" href="css/base.css">  
+   <script type="application/ld+json">
+   {
+     "@context": "https://schema.org",
+     "@type": "Person",
+     "name": "Farhan Labib",
+     "url": "https://farhan2580.github.io/Portfolio/",
+     "image": "https://farhan2580.github.io/Portfolio/images/profile-pic.jpg",
+     "description": "Computer Science and Engineering graduate from the University of Asia Pacific, interested in web development, software engineering, machine learning and AI.",
+     "jobTitle": "Computer Science and Engineering Graduate",
+     "alumniOf": {
+       "@type": "CollegeOrUniversity",
+       "name": "University of Asia Pacific",
+       "url": "https://www.uap-bd.edu"
+     },
+     "address": {
+       "@type": "PostalAddress",
+       "addressLocality": "Dhaka",
+       "addressCountry": "BD"
+     },
+     "knowsAbout": [
+       "Web Development",
+       "Software Engineering",
+       "Data Science",
+       "Machine Learning",
+       "Artificial Intelligence",
+       "Data Analytics",
+       "Python",
+       "Django",
+       "C++",
+       "JavaScript",
+       "Deep Learning",
+       "SQL",
+       "Unity"
+     ],
+     "sameAs": [
+       "https://github.com/Farhan2580",
+       "https://www.facebook.com/profile.php?id=100075093945830",
+       "https://www.instagram.com/lab.ib2580"
+     ]
+   }
+   </script>
+   <link rel="preload" href="fonts/poppins/poppins-medium-webfont.woff2" as="font" type="font/woff2" crossorigin>
+   <link rel="preload" href="fonts/poppins/poppins-bold-webfont.woff2" as="font" type="font/woff2" crossorigin>
+   <link rel="preload" href="fonts/lora/lora-regular-webfont.woff" as="font" type="font/woff" crossorigin>
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" media="print" onload="this.media='all'">
+   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap"></noscript>
+   <link rel="stylesheet" href="css/base.css">
+   <link rel="stylesheet" href="css/fonts.css">
+   <link rel="stylesheet" href="css/font-awesome/css/font-awesome.site.min.css">
    <link rel="stylesheet" href="css/main.css">
-   <link rel="stylesheet" href="css/vendor.css">     
+   <link rel="stylesheet" href="css/cinematic.css">
+   <script src="js/stats.js" defer></script>
+   <script src="js/lenis.min.js" defer></script>
+   <script src="js/cinematic.js" defer></script>
 
    <style>
       .skill-tags { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
@@ -264,7 +317,7 @@
       #about .intro-container-v8 { max-width: 1160px; gap: clamp(40px, 7vw, 92px); }
       #about .profile-box-v8 { filter: drop-shadow(0 22px 34px rgba(74, 54, 117, .12)); }
       #about .img-wrapper-v8 { border: 7px solid rgba(255,255,255,.92); box-shadow: 0 18px 48px rgba(73, 48, 113, .16); }
-      #about .status-indicator { border-color: #e7e2f3; color: #334155; box-shadow: 0 8px 24px rgba(52, 42, 84, .12); }
+      #about .status-indicator { border-color: #e7e2f3; color: #334155; box-shadow: 0 8px 24px rgba(52, 42, 84, .12); white-space: nowrap; }
       #about .kicker-v8 { display: inline-flex; align-items: center; gap: 8px; padding: 7px 12px; border: 1px solid #f1d9e7; border-radius: 999px; background: rgba(255,255,255,.74); color: #a12668; font-size: 1.15rem; letter-spacing: .16em; }
       #about .hero-title-v8 { font-size: clamp(4rem, 5.2vw, 6.4rem); letter-spacing: -.055em; }
       #about .bio-glass-card { border: 1px solid rgba(120, 97, 158, .12); box-shadow: 0 14px 36px rgba(80,55,130,.07); }
@@ -412,10 +465,12 @@
       }
    </style>
 
-   <script src="js/modernizr.js"></script>
+   <script>document.documentElement.className = document.documentElement.className.replace(/\bno-js\b/, 'js');</script>
 </head>
 
 <body id="top">
+   <div class="cine-bar top" aria-hidden="true"></div>
+   <div class="cine-bar bottom" aria-hidden="true"></div>
 
 
 
@@ -426,7 +481,7 @@
         <div style="position: absolute; width: 100%; height: 100%; background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent); left: -100%; animation: flare 3s infinite;"></div>
     </button>
 
-    <div id="bot-window" role="dialog" aria-label="Portfolio assistant" style="display: none; width: 360px; height: 550px; background: rgba(8, 8, 8, 0.95); backdrop-filter: blur(25px); border: 1px solid rgba(204, 0, 95, 0.4); border-radius: 30px; position: absolute; bottom: 85px; left: 0; flex-direction: column; overflow: hidden; box-shadow: 0 40px 80px rgba(0,0,0,0.9); transform: translateY(20px); transition: 0.5s ease-out;">
+    <div id="bot-window" data-lenis-prevent role="dialog" aria-label="Portfolio assistant" style="display: none; width: 360px; height: 550px; background: rgba(8, 8, 8, 0.95); backdrop-filter: blur(25px); border: 1px solid rgba(204, 0, 95, 0.4); border-radius: 30px; position: absolute; bottom: 85px; left: 0; flex-direction: column; overflow: hidden; box-shadow: 0 40px 80px rgba(0,0,0,0.9); transform: translateY(20px); transition: 0.5s ease-out;">
         
         <div style="padding: 20px; background: linear-gradient(to right, rgba(204,0,95,0.1), transparent); border-bottom: 1px solid rgba(255,255,255,0.05); display: flex; justify-content: space-between; align-items: center;">
             <div style="display: flex; align-items: center; gap: 12px;">
@@ -590,9 +645,9 @@
             id: 'thesis',
             keywords: ['thesis', 'research', 'sleep stage', 'sleep classification', 'sleep edf', 'eeg', 'deep learning project', 'থিসিস', 'গবেষণা', 'রিসার্চ'],
             answers: {
-                en: "The thesis is titled Sleep Stage Classification. The portfolio describes it as deep-learning research using Python and EEG data, supervised by Md. Mahedi Hassan, and lists an A+ grade. <a href=\"https://github.com/Farhan2580/Sleep-EDF-Thesis.git\" target=\"_blank\" rel=\"noopener noreferrer\">View the source repository</a>.",
-                bn: "থিসিসের নাম Sleep Stage Classification। Portfolio অনুযায়ী এটি Python ও EEG data দিয়ে করা deep-learning research, supervisor Md. Mahedi Hassan; সেখানে A+ grade উল্লেখ আছে। <a href=\"https://github.com/Farhan2580/Sleep-EDF-Thesis.git\" target=\"_blank\" rel=\"noopener noreferrer\">Source repository দেখুন</a>।",
-                banglish: "Thesis-er nam Sleep Stage Classification. Portfolio onujayi eti Python o EEG data diye kora deep-learning research, supervisor Md. Mahedi Hassan; ekhane A+ grade ullekh ache. <a href=\"https://github.com/Farhan2580/Sleep-EDF-Thesis.git\" target=\"_blank\" rel=\"noopener noreferrer\">Source repository dekhun</a>."
+                en: "The thesis is titled Sleep Stage Classification. The portfolio describes it as deep-learning research using Python and EEG data, supervised by Md. Mahedi Hassan, and lists an A+ grade. The model reached 77.17% test accuracy. <a href=\"thesis.html\">Read the thesis summary</a> or <a href=\"https://github.com/Farhan2580/Sleep-EDF-Thesis\" target=\"_blank\" rel=\"noopener noreferrer\">view the source repository</a>.",
+                bn: "থিসিসের নাম Sleep Stage Classification। Portfolio অনুযায়ী এটি Python ও EEG data দিয়ে করা deep-learning research, supervisor Md. Mahedi Hassan; সেখানে A+ grade উল্লেখ আছে। Model-টির test accuracy 77.17%। <a href=\"thesis.html\">Thesis-এর বিস্তারিত পড়ুন</a> অথবা <a href=\"https://github.com/Farhan2580/Sleep-EDF-Thesis\" target=\"_blank\" rel=\"noopener noreferrer\">source repository দেখুন</a>।",
+                banglish: "Thesis-er nam Sleep Stage Classification. Portfolio onujayi eti Python o EEG data diye kora deep-learning research, supervisor Md. Mahedi Hassan; ekhane A+ grade ullekh ache. Model-tir test accuracy 77.17%. <a href=\"thesis.html\">Thesis-er bistarito porun</a> othoba <a href=\"https://github.com/Farhan2580/Sleep-EDF-Thesis\" target=\"_blank\" rel=\"noopener noreferrer\">source repository dekhun</a>."
             }
         },
         {
@@ -807,7 +862,6 @@
 
 
     <style>
-        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap');
         
         .premium-header-v15 {
             font-family: 'Inter', sans-serif;
@@ -987,18 +1041,28 @@
             });
         });
     
-        window.addEventListener('scroll', () => {
+        // Restyle the header only when it crosses the 50px line, not on every scroll event
+        (function () {
             const header = document.querySelector('.premium-header-v15');
-            if(window.scrollY > 50) {
-                header.style.background = 'rgba(5, 5, 5, 0.92)';
-                header.style.height = '75px';
-                header.style.borderBottom = '1px solid rgba(255,255,255,0.05)';
-            } else {
-                header.style.background = 'transparent';
-                header.style.height = '90px';
-                header.style.borderBottom = 'none';
+            let compact = null;
+            function updateHeader() {
+                const next = window.scrollY > 50;
+                if (next === compact) return;
+                compact = next;
+                if (compact) {
+                    header.style.background = 'rgba(5, 5, 5, 0.92)';
+                    header.style.height = '75px';
+                    header.style.borderBottom = '1px solid rgba(255,255,255,0.05)';
+                } else {
+                    header.style.background = 'transparent';
+                    header.style.height = '90px';
+                    header.style.borderBottom = 'none';
+                }
             }
-        });
+            window.addEventListener('scroll', updateHeader, { passive: true });
+            // Check once the page is laid out (reading scrollY while parsing forces an early layout)
+            requestAnimationFrame(updateHeader);
+        })();
     </script>
 
 
@@ -1039,10 +1103,10 @@
 
    
 
-   <section id="intro">   
+   <section id="intro" data-cine-hero>   
     <div class="intro-overlay"></div>   
     <canvas id="intro-3d-canvas" aria-hidden="true"></canvas>
-    <div class="intro-content">
+    <div class="intro-content" data-cine-hero-layer>
         <div class="row">
             <div class="col-twelve">
                 <h5>Hello, I am</h5>
@@ -1056,10 +1120,10 @@
         </div>                  
     </div> 
     
-    <ul class="intro-social">        
-          <li><a href="https://github.com/Farhan2580"><i class="fa fa-github"></i></a></li>
-          <li><a href="https://www.facebook.com/profile.php?id=100075093945830"><i class="fa fa-facebook"></i></a></li>
-          <li><a href="https://www.instagram.com/lab.ib2580"><i class="fa fa-instagram"></i></a></li>
+    <ul class="intro-social" data-cine-hero-layer>        
+          <li><a href="https://github.com/Farhan2580" aria-label="GitHub"><i class="fa fa-github" aria-hidden="true"></i></a></li>
+          <li><a href="https://www.facebook.com/profile.php?id=100075093945830" aria-label="Facebook"><i class="fa fa-facebook" aria-hidden="true"></i></a></li>
+          <li><a href="https://www.instagram.com/lab.ib2580" aria-label="Instagram"><i class="fa fa-instagram" aria-hidden="true"></i></a></li>
     </ul>          
    </section>
 
@@ -1255,39 +1319,19 @@
               }
           });
 
-          resizeCanvas();
-          observer.observe(canvas);
-          startAnimation();
+          // Start after the first frame so the canvas doesn't hold up the first paint
+          requestAnimationFrame(() => setTimeout(() => {
+              resizeCanvas();
+              observer.observe(canvas);
+              startAnimation();
+          }, 0));
       })();
    </script>
 
-   <script src="js/jquery-2.1.3.min.js"></script>
-   <script src="js/plugins.js"></script>
-   <script src="js/main.js"></script>
+   <script src="js/main.js" defer></script>
 
-   <script>
-      $(document).ready(function() {
-          var toggleButton = $('.menu-toggle'),
-              nav = $('#main-nav-wrap');
 
-          // Toggle menu on click
-          toggleButton.on('click', function(event) {
-              event.preventDefault();
-              toggleButton.toggleClass('is-clicked');
-              nav.slideToggle();
-          });
-
-          // Close menu when a link is clicked
-          nav.find('li a').on("click", function() {
-              if (toggleButton.is(':visible')) { // Only on mobile
-                  toggleButton.removeClass('is-clicked');
-                  nav.fadeOut();
-              }
-          });
-      });
-   </script>
-
-   <section id="about" class="about-section-final" style="background: #fdfdfd; padding: 120px 0; overflow: hidden; position: relative;">
+   <section id="about" data-cine-scene="warm" class="about-section-final" style="background: #fdfdfd; padding: 120px 0; overflow: hidden; position: relative;">
     
     <div class="bg-circle-1"></div>
     <div class="bg-circle-2"></div>
@@ -1306,7 +1350,7 @@
                     <div class="orbit-ring"></div>
                     <div class="orbit-ring-two"></div>
                     <div class="img-wrapper-v8">
-                        <img src="images/profile-pic.jpg" alt="Farhan Labib" class="main-img-v8">
+                        <img src="images/profile-pic.jpg" alt="Farhan Labib" class="main-img-v8" loading="lazy" decoding="async">
                     </div>
                     <div class="status-indicator">
                         <span class="pulse-dot"></span> Available for Work
@@ -1372,7 +1416,7 @@
                     <span class="skill-badge"><i class="fa fa-terminal"></i> Python</span>
                     <span class="skill-badge"><i class="fa fa-code"></i> Django</span>
                     <span class="skill-badge"><i class="fa fa-cogs"></i> C / C++</span>
-                    <span class="skill-badge"><i class="fa fa-brain"></i> Machine Learning</span>
+                    <span class="skill-badge"><i class="fa fa-microchip" aria-hidden="true"></i> Machine Learning</span>
                     <span class="skill-badge"><i class="fa fa-microchip"></i> Deep Learning</span>
                     <span class="skill-badge"><i class="fa fa-database"></i> SQL / MySQL</span>
                     <span class="skill-badge"><i class="fa fa-github"></i> Git / GitHub</span>
@@ -1384,7 +1428,7 @@
     <div class="row button-section" style="text-align: center; margin-top: 8rem; position: relative; z-index: 10;">
         <div class="col-twelve">
             <a href="https://wa.me/+8801300972969" class="btn-main-final primary">Get In Touch</a>
-            <a href="images/my-resume.pdf" download class="btn-main-final secondary">Download My CV</a>
+            <a href="images/my-resume.pdf" download class="btn-main-final secondary" data-goatcounter-click="cv-download" data-goatcounter-title="Download CV">Download My CV</a>
         </div>
     </div>
 
@@ -1494,7 +1538,7 @@
 
 
 
-   <section id="resume" class="resume-section" style="background: #f0f2f5; padding: 100px 0; position: relative; overflow: hidden;">
+   <section id="resume" data-cine-scene="cool" class="resume-section" style="background: #f0f2f5; padding: 100px 0; position: relative; overflow: hidden;">
     <div class="ambient-3d-scene" aria-hidden="true">
         <span class="ambient-3d-system ambient-system-one">
             <span class="ambient-3d-sphere"></span>
@@ -1763,7 +1807,7 @@
     </style>
 </section>
 
-<section id="projects" class="projects-showcase">
+<section id="projects" data-cine-scene="violet" class="projects-showcase">
     <div class="ambient-3d-scene" aria-hidden="true">
         <span class="ambient-3d-system ambient-system-one">
             <span class="ambient-3d-sphere"></span>
@@ -1776,7 +1820,7 @@
         <div class="col-twelve">
             <h5>PROJECTS</h5>
             <h1>See My Projects in Action</h1>
-            <p class="lead">Short clips from the live versions. Open any project to try it yourself.</p>
+            <p class="lead">Short clips from my projects. Open a demo to try it yourself, or read the code on GitHub.</p>
         </div>
     </div>
 
@@ -1792,7 +1836,7 @@
                             <span class="media-live"><span class="pulse-dot" aria-hidden="true"></span>Live</span>
                         </div>
                         <div class="media-screen">
-                            <video muted loop playsinline preload="none" poster="images/projects/forma-poster.jpg" aria-label="Screen recording of Forma Math Studio: the home screen, the trigonometry unit circle, a graph and a geometry lesson">
+                            <video muted loop playsinline preload="none" data-poster="images/projects/forma-poster.jpg" aria-label="Screen recording of Forma Math Studio: the home screen, the trigonometry unit circle, a graph and a geometry lesson">
                                 <source src="images/projects/forma.mp4" type="video/mp4">
                             </video>
                             <div class="media-controls">
@@ -1818,8 +1862,8 @@
                     </div>
                     <div class="project-show-footer">
                         <div class="project-show-actions">
-                            <a href="https://farhan2580.github.io/forma-math-studio/" target="_blank" rel="noopener noreferrer" class="btn-main-final primary" data-haptic="true">Live Demo <i class="fa fa-external-link" aria-hidden="true"></i></a>
-                            <a href="https://github.com/Farhan2580/forma-math-studio" target="_blank" rel="noopener noreferrer" class="btn-main-final secondary" data-haptic="true">GitHub <i class="fa fa-github" aria-hidden="true"></i></a>
+                            <a href="https://farhan2580.github.io/forma-math-studio/" target="_blank" rel="noopener noreferrer" class="btn-main-final primary" data-haptic="true" data-goatcounter-click="forma-demo" data-goatcounter-title="Forma Math Studio: Live Demo">Live Demo <i class="fa fa-external-link" aria-hidden="true"></i></a>
+                            <a href="https://github.com/Farhan2580/forma-math-studio" target="_blank" rel="noopener noreferrer" class="btn-main-final secondary" data-haptic="true" data-goatcounter-click="forma-github" data-goatcounter-title="Forma Math Studio: GitHub">GitHub <i class="fa fa-github" aria-hidden="true"></i></a>
                         </div>
                     </div>
                 </article>
@@ -1832,7 +1876,7 @@
                             <span class="media-live"><span class="pulse-dot" aria-hidden="true"></span>Live</span>
                         </div>
                         <div class="media-screen">
-                            <video muted loop playsinline preload="none" poster="images/projects/haven-poster.jpg" aria-label="Roadside Haven gameplay: the motel reception, driving through town and the title screen">
+                            <video muted loop playsinline preload="none" data-poster="images/projects/haven-poster.jpg" aria-label="Roadside Haven gameplay: the motel reception, driving through town and the title screen">
                                 <source src="images/projects/haven.mp4" type="video/mp4">
                             </video>
                             <div class="media-controls">
@@ -1859,8 +1903,8 @@
                     </div>
                     <div class="project-show-footer">
                         <div class="project-show-actions">
-                            <a href="https://farhan2580.github.io/Road_side_Haven/" target="_blank" rel="noopener noreferrer" class="btn-main-final primary" data-haptic="true">Play Demo <i class="fa fa-external-link" aria-hidden="true"></i></a>
-                            <a href="https://github.com/Farhan2580/Road_side_Haven" target="_blank" rel="noopener noreferrer" class="btn-main-final secondary" data-haptic="true">GitHub <i class="fa fa-github" aria-hidden="true"></i></a>
+                            <a href="https://farhan2580.github.io/Road_side_Haven/" target="_blank" rel="noopener noreferrer" class="btn-main-final primary" data-haptic="true" data-goatcounter-click="haven-demo" data-goatcounter-title="Roadside Haven: Play Demo">Play Demo <i class="fa fa-external-link" aria-hidden="true"></i></a>
+                            <a href="https://github.com/Farhan2580/Road_side_Haven" target="_blank" rel="noopener noreferrer" class="btn-main-final secondary" data-haptic="true" data-goatcounter-click="haven-github" data-goatcounter-title="Roadside Haven: GitHub">GitHub <i class="fa fa-github" aria-hidden="true"></i></a>
                         </div>
                     </div>
                 </article>
@@ -1873,7 +1917,7 @@
                             <span class="media-live"><span class="pulse-dot" aria-hidden="true"></span>Live</span>
                         </div>
                         <div class="media-screen">
-                            <video muted loop playsinline preload="none" poster="images/projects/gadgetflow-poster.jpg" aria-label="Screen recording of the GadgetFlow store: the 3D product showroom and the home page product sections">
+                            <video muted loop playsinline preload="none" data-poster="images/projects/gadgetflow-poster.jpg" aria-label="Screen recording of the GadgetFlow store: the 3D product showroom and the home page product sections">
                                 <source src="images/projects/gadgetflow.mp4" type="video/mp4">
                             </video>
                             <div class="media-controls">
@@ -1901,8 +1945,49 @@
                     <div class="project-show-footer">
                         <p class="project-show-note">Free server: the first visit can take up to a minute to load.</p>
                         <div class="project-show-actions">
-                            <a href="https://farhan-gadgetflow.onrender.com/" target="_blank" rel="noopener noreferrer" class="btn-main-final primary" data-haptic="true">Live Demo <i class="fa fa-external-link" aria-hidden="true"></i></a>
-                            <a href="https://github.com/Farhan2580/E-commerce" target="_blank" rel="noopener noreferrer" class="btn-main-final secondary" data-haptic="true">GitHub <i class="fa fa-github" aria-hidden="true"></i></a>
+                            <a href="https://farhan-gadgetflow.onrender.com/" target="_blank" rel="noopener noreferrer" class="btn-main-final primary" data-haptic="true" data-goatcounter-click="gadgetflow-demo" data-goatcounter-title="GadgetFlow: Live Demo">Live Demo <i class="fa fa-external-link" aria-hidden="true"></i></a>
+                            <a href="https://github.com/Farhan2580/E-commerce" target="_blank" rel="noopener noreferrer" class="btn-main-final secondary" data-haptic="true" data-goatcounter-click="gadgetflow-github" data-goatcounter-title="GadgetFlow: GitHub">GitHub <i class="fa fa-github" aria-hidden="true"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="glass-card-v9 project-show-card project-thesis">
+                    <div class="project-media">
+                        <div class="media-bar">
+                            <span class="media-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                            <span class="media-address"><i class="fa fa-github" aria-hidden="true"></i><span>github.com/Farhan2580/Sleep-EDF-Thesis</span></span>
+                            <span class="media-live is-grade"><i class="fa fa-graduation-cap" aria-hidden="true"></i>A+</span>
+                        </div>
+                        <div class="media-screen">
+                            <video muted loop playsinline preload="none" data-poster="images/projects/thesis-poster.jpg" aria-label="Thesis results: 77.17 percent test accuracy and macro F1 of 0.768, the confusion matrix and the training curves">
+                                <source src="images/projects/thesis.mp4" type="video/mp4">
+                            </video>
+                            <div class="media-controls">
+                                <button type="button" class="media-btn media-expand" aria-label="Watch thesis results clip larger"><i class="fa fa-expand" aria-hidden="true"></i></button>
+                                <button type="button" class="media-btn media-toggle" aria-label="Play clip"><i class="fa fa-play" aria-hidden="true"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="card-header-v9">
+                        <i class="fa fa-moon-o header-icon" aria-hidden="true"></i>
+                        <h3>Sleep Stage Classification</h3>
+                    </div>
+                    <p class="project-show-text">My undergraduate thesis: a deep learning model that scores sleep stages from EEG, EOG and EMG recordings.</p>
+                    <ul class="project-show-features">
+                        <li><i class="fa fa-check" aria-hidden="true"></i>77.17% test accuracy, macro F1 0.768</li>
+                        <li><i class="fa fa-check" aria-hidden="true"></i>Residual CNN with BiLSTM and attention</li>
+                        <li><i class="fa fa-check" aria-hidden="true"></i>Trained on 197 Sleep-EDF recordings</li>
+                    </ul>
+                    <div class="project-show-tags">
+                        <span><i class="fa fa-terminal" aria-hidden="true"></i> Python</span>
+                        <span><i class="fa fa-cogs" aria-hidden="true"></i> TensorFlow</span>
+                        <span><i class="fa fa-bar-chart" aria-hidden="true"></i> scikit-learn</span>
+                        <span><i class="fa fa-heartbeat" aria-hidden="true"></i> MNE-Python</span>
+                    </div>
+                    <div class="project-show-footer">
+                        <div class="project-show-actions">
+                            <a href="thesis.html" class="btn-main-final primary" data-haptic="true">View Thesis <i class="fa fa-file-text-o" aria-hidden="true"></i></a>
+                            <a href="https://github.com/Farhan2580/Sleep-EDF-Thesis" target="_blank" rel="noopener noreferrer" class="btn-main-final secondary" data-haptic="true" data-goatcounter-click="thesis-github" data-goatcounter-title="Thesis: GitHub">GitHub <i class="fa fa-github" aria-hidden="true"></i></a>
                         </div>
                     </div>
                 </article>
@@ -1949,8 +2034,8 @@
 
         .project-show-grid {
             display: grid;
-            grid-template-columns: repeat(3, minmax(0, 1fr));
-            gap: 28px;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 30px;
             margin-top: 2rem;
         }
 
@@ -1973,6 +2058,9 @@
         #projects .project-forma { --card-accent: #6554c0; --card-tint: #efedff; }
         #projects .project-haven { --card-accent: #168d82; --card-tint: #e3f6f2; }
         #projects .project-gadgetflow { --card-accent: #d34b82; --card-tint: #ffeaf3; }
+        #projects .project-thesis { --card-accent: #c17a19; --card-tint: #fff3e0; background: linear-gradient(145deg, #fff 70%, #fff6e8); }
+        #projects .media-live.is-grade { color: #b0145f; }
+        #projects .media-live.is-grade i { font-size: 1.1rem; }
 
         /* Video framed as a browser window */
         #projects .project-media {
@@ -2054,7 +2142,7 @@
 
         #projects .card-header-v9 { gap: 12px; margin-bottom: 16px; padding: 0 4px 14px; border-bottom: 1px solid rgba(108, 89, 143, .11); }
         #projects .header-icon { font-size: 2.6rem; background: linear-gradient(135deg, #ff4b2b, #cc005f 55%, #705cff); -webkit-background-clip: text; background-clip: text; color: transparent; }
-        #projects .card-header-v9 h3 { font-size: 1.95rem; letter-spacing: -.035em; }
+        #projects .card-header-v9 h3 { font-size: 2.1rem; letter-spacing: -.035em; }
 
         #projects .project-show-text { margin: 0 4px 14px; color: #5a5670; font-size: 1.5rem; line-height: 1.75; }
 
@@ -2162,10 +2250,7 @@
             #projects .ambient-tilt:hover { transform: perspective(1000px) rotateX(var(--tilt-x, 0deg)) rotateY(var(--tilt-y, 0deg)) translateY(-7px); }
         }
 
-        @media screen and (max-width: 1199px) {
-            .project-show-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-            .project-show-grid > .project-show-card:last-child:nth-child(odd) { grid-column: 1 / -1; justify-self: center; width: calc(50% - 14px); }
-        }
+        .project-show-grid > .project-show-card:last-child:nth-child(odd) { grid-column: 1 / -1; justify-self: center; width: calc(50% - 15px); }
         @media screen and (max-width: 680px) {
             #projects { padding: 80px 0 90px; }
             .project-show-grid { grid-template-columns: 1fr; gap: 24px; }
@@ -2219,6 +2304,7 @@
                 lastTrigger = trigger;
                 lightbox.querySelector('h3').textContent = card.querySelector('h3').textContent;
                 lightboxLink.href = demoLink.href;
+                if (demoLink.target) { lightboxLink.target = demoLink.target; lightboxLink.rel = demoLink.rel; } else { lightboxLink.removeAttribute('target'); lightboxLink.removeAttribute('rel'); }
                 lightboxLink.innerHTML = demoLink.innerHTML;
                 lightbox.querySelector('.lightbox-bar').replaceChildren(box.querySelector('.media-bar').cloneNode(true));
                 lightboxVideo.setAttribute('aria-label', cardVideo.getAttribute('aria-label'));
@@ -2270,9 +2356,35 @@
                 video.addEventListener('click', () => openLightbox(box, expand));
             });
 
+            // Posters load when a card gets near the screen, so they don't slow down the first paint
+            const posterVideos = document.querySelectorAll('#projects video[data-poster]');
+            const setPoster = video => { if (!video.poster) video.poster = video.dataset.poster; };
+            if ('IntersectionObserver' in window) {
+                const posterObserver = new IntersectionObserver(entries => {
+                    entries.forEach(entry => {
+                        if (!entry.isIntersecting) return;
+                        setPoster(entry.target);
+                        posterObserver.unobserve(entry.target);
+                    });
+                }, { rootMargin: '1200px 0px' });
+                posterVideos.forEach(video => posterObserver.observe(video));
+            } else {
+                posterVideos.forEach(setPoster);
+            }
+
             if (!('IntersectionObserver' in window)) {
                 if (!reduceMotion.matches) mediaBoxes.forEach(playClip);
                 return;
+            }
+
+            // Starting a clip spins up the video decoder, which can stall a frame or two.
+            // Wait until scrolling pauses so that never happens mid-scroll (the poster is the first frame anyway).
+            let lastScroll = 0;
+            window.addEventListener('scroll', () => { lastScroll = performance.now(); }, { passive: true });
+            function whenScrollSettles(fn) {
+                const wait = 240 - (performance.now() - lastScroll);
+                if (wait <= 0) fn();
+                else setTimeout(() => whenScrollSettles(fn), wait);
             }
 
             // Play only while a clip is on screen, and never on its own for reduced-motion users.
@@ -2282,9 +2394,13 @@
                     const video = box.querySelector('video');
                     if (box === activeBox) return;
                     if (entry.isIntersecting) {
-                        if (!reduceMotion.matches && !box.dataset.userPaused) playClip(box);
-                    } else if (!video.paused) {
-                        video.pause();
+                        box.dataset.inView = 'true';
+                        whenScrollSettles(() => {
+                            if (box.dataset.inView && box !== activeBox && video.paused && !reduceMotion.matches && !box.dataset.userPaused) playClip(box);
+                        });
+                    } else {
+                        delete box.dataset.inView;
+                        if (!video.paused) video.pause();
                     }
                 });
             }, { threshold: 0.35 });
@@ -2542,7 +2658,7 @@
     </div>
     <a href="https://wa.me/8801300972969" target="_blank" rel="noopener noreferrer" aria-label="Chat with Farhan on WhatsApp" class="whatsapp-btn">
         <div class="online-dot"></div>
-        <img src="https://cdn-icons-png.flaticon.com/512/3670/3670051.png" alt="WhatsApp">
+        <img src="https://cdn-icons-png.flaticon.com/512/3670/3670051.png" alt="WhatsApp" loading="lazy" decoding="async">
     </a>
 </div>
 
@@ -2550,7 +2666,6 @@
 
 
 
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
 
 
 <footer class="footer-v11">
@@ -2709,7 +2824,7 @@
 
         .footer-logo span { color: #CC005F; }
 
-        .footer-tagline { color: #666; font-size: 1.6rem; margin-bottom: 40px; }
+        .footer-tagline { color: #8a8a8a; font-size: 1.6rem; margin-bottom: 40px; }
 
         .social-links-v11 {
             display: flex;
@@ -2935,27 +3050,5 @@
     }, true);
 </script>
 
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "Farhan Labib",
-  "url": "https://farhan2580.github.io/Portfolio/",
-  "jobTitle": "Computer Science and Engineering Graduate",
-  "knowsAbout": [
-    "Web Development",
-    "Software Engineering",
-    "Data Science",
-    "Machine Learning",
-    "Artificial Intelligence",
-    "Data Analytics"
-  ],
-  "sameAs": [
-    "https://github.com/Farhan2580",
-    "https://www.instagram.com/lab.ib2580",
-    "https://www.facebook.com/profile.php?id=100075093945830"
-  ]
-}
-</script>
 </body>
 </html>

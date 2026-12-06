@@ -1,0 +1,155 @@
+/*
+ * Cinematic layer: scroll-driven background, section reveals, hero exit,
+ * letterbox opening, smooth scrolling and page transitions.
+ * Used by index.html and thesis.html. Everything here only switches on when
+ * js/cinematic.js adds body.cine-on.
+ *
+ * Only opacity, translate and scale are animated, so the browser can run
+ * every effect on the GPU without repainting the page.
+ */
+
+/* Smooth scrolling (Lenis) */
+html.lenis, html.lenis body { height: auto; }
+/* The hero was sized as 100% of body; with body at auto height, give it the screen height directly */
+html.lenis #intro { height: 100vh; }
+html.lenis-smooth { scroll-behavior: auto !important; }
+.lenis:not(.lenis-autoToggle).lenis-stopped { overflow: clip; }
+.lenis [data-lenis-prevent] { overscroll-behavior: contain; }
+.lenis.lenis-smooth iframe { pointer-events: none; }
+
+/* Background "film" behind the light sections */
+.cine-bg {
+   position: fixed;
+   inset: 0;
+   z-index: -1;
+   overflow: hidden;
+   pointer-events: none;
+}
+.cine-bg canvas {
+   position: absolute;
+   inset: 0;
+   width: 100%;
+   height: 100%;
+}
+
+/* Let the film show through the light sections of the portfolio */
+body.cine-on #about {
+   background: linear-gradient(140deg, rgba(255,255,255,.54) 0%, rgba(255,248,252,.32) 48%, rgba(246,247,255,.46) 100%) !important;
+}
+body.cine-on #resume {
+   background: linear-gradient(145deg, rgba(243,245,255,.5) 0%, rgba(255,247,242,.3) 54%, rgba(240,251,248,.46) 100%) !important;
+}
+body.cine-on #projects {
+   background: linear-gradient(140deg, rgba(255,255,255,.52) 0%, rgba(255,248,252,.3) 48%, rgba(246,247,255,.46) 100%) !important;
+}
+/* A frosted card over a moving background would be re-blurred every frame: use solid glass instead */
+body.cine-on .bio-glass-card {
+   -webkit-backdrop-filter: none;
+   backdrop-filter: none;
+   background: rgba(255,255,255,.86);
+}
+
+/* Section entrances: rise from depth */
+body.cine-on.motion-ready .scroll-3d-reveal {
+   opacity: 0;
+   translate: 0 64px;
+   scale: .94;
+   transition:
+      opacity 1.1s cubic-bezier(.16, 1, .3, 1),
+      translate 1.5s cubic-bezier(.16, 1, .3, 1),
+      scale 1.5s cubic-bezier(.16, 1, .3, 1);
+   transition-delay: var(--reveal-delay, 0ms);
+}
+body.cine-on.motion-ready .scroll-3d-reveal:not(.is-revealed) { will-change: opacity, translate, scale; }
+body.cine-on.motion-ready .scroll-3d-reveal.is-revealed {
+   opacity: 1;
+   translate: 0 0;
+   scale: 1;
+}
+
+/* Reveals on pages without the portfolio's own reveal script (thesis.html) */
+body.cine-on .cine-reveal {
+   opacity: 0;
+   translate: 0 52px;
+   scale: .96;
+   transition:
+      opacity 1s cubic-bezier(.16, 1, .3, 1),
+      translate 1.4s cubic-bezier(.16, 1, .3, 1),
+      scale 1.4s cubic-bezier(.16, 1, .3, 1);
+   transition-delay: var(--cine-delay, 0ms);
+}
+body.cine-on .cine-reveal:not(.is-in) { will-change: opacity, translate, scale; }
+body.cine-on .cine-reveal.is-in {
+   opacity: 1;
+   translate: 0 0;
+   scale: 1;
+}
+
+/* Titles: each word rises out of its own mask, one after another */
+.cine-w {
+   display: inline-block;
+   overflow: hidden;
+   vertical-align: bottom;
+   padding: .1em .03em .16em;
+   margin: -.1em -.03em -.16em;
+}
+.cine-wi {
+   display: inline-block;
+   transition: translate 1.15s cubic-bezier(.16, 1, .3, 1);
+   transition-delay: calc(var(--w, 0) * 75ms + 140ms);
+}
+body.cine-on .scroll-3d-reveal:not(.is-revealed) .cine-wi,
+body.cine-on .cine-reveal:not(.is-in) .cine-wi {
+   translate: 0 118%;
+}
+
+/* Hero exit: the scene darkens as it scrolls away. Its content sinks while
+   fading, so keep it inside the hero instead of drifting over About. */
+body.cine-on [data-cine-hero] { overflow: clip; }
+.cine-hero-shade {
+   position: absolute;
+   inset: 0;
+   z-index: 1;
+   pointer-events: none;
+   background: radial-gradient(ellipse at 50% 40%, rgba(5,5,8,.55), rgba(5,5,8,.92) 75%);
+   opacity: 0;
+   will-change: opacity;
+}
+
+/* Letterbox opening on first load */
+.cine-bar {
+   position: fixed;
+   left: 0;
+   right: 0;
+   z-index: 100000;
+   height: 11vh;
+   background: #000;
+   pointer-events: none;
+   animation: cine-bar-open 1.5s cubic-bezier(.65, 0, .35, 1) .35s forwards;
+}
+.cine-bar.top { top: 0; transform-origin: top; }
+.cine-bar.bottom { bottom: 0; transform-origin: bottom; }
+@keyframes cine-bar-open { to { transform: scaleY(0); } }
+
+/* Page to page transition (index.html <-> thesis.html) */
+@view-transition { navigation: auto; }
+::view-transition-old(root) { animation: cine-page-out .45s cubic-bezier(.4, 0, .2, 1) both; }
+::view-transition-new(root) { animation: cine-page-in .7s cubic-bezier(.16, 1, .3, 1) both; }
+@keyframes cine-page-out { to { opacity: 0; scale: .97; } }
+@keyframes cine-page-in { from { opacity: 0; scale: 1.03; } }
+
+/* Phones: shorter moves */
+@media (max-width: 768px), (pointer: coarse) {
+   body.cine-on.motion-ready .scroll-3d-reveal,
+   body.cine-on .cine-reveal { translate: 0 36px; scale: .97; }
+   body.cine-on.motion-ready .scroll-3d-reveal.is-revealed,
+   body.cine-on .cine-reveal.is-in { translate: 0 0; scale: 1; }
+   .cine-bar { height: 8vh; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+   body.cine-on .cine-reveal { opacity: 1; translate: none; scale: none; transition: none; }
+   .cine-wi { transition: none; }
+   .cine-bar { display: none; }
+   ::view-transition-old(root), ::view-transition-new(root) { animation: none; }
+}

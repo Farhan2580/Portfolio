@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="utf-8">
+   <title>Page not found | Farhan Labib</title>
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+   <meta name="robots" content="noindex">
+   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23050505'/%3E%3Cpath d='M17 13h27v9H27v6h15v9H27v14H17z' fill='%23fff'/%3E%3Ccircle cx='48.5' cy='46' r='5.5' fill='%23CC005F'/%3E%3C/svg%3E">
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+   <link href="https://fonts.googleapis.com/css2?family=Lora&family=Poppins:wght@600;800&display=swap" rel="stylesheet">
+   <style>
+      * { box-sizing: border-box; }
+      html, body { height: 100%; margin: 0; }
+      body {
+         position: relative;
+         display: flex;
+         flex-direction: column;
+         min-height: 100vh;
+         overflow-x: hidden;
+         color: #fff;
+         font-family: Lora, Georgia, serif;
+         background:
+            radial-gradient(ellipse at 12% 18%, rgba(204,0,95,.22), transparent 34%),
+            radial-gradient(ellipse at 90% 78%, rgba(75,91,220,.2), transparent 36%),
+            radial-gradient(ellipse at 67% 12%, rgba(255,104,54,.11), transparent 28%),
+            #080808;
+      }
+      header { display: flex; align-items: center; height: 90px; padding: 0 clamp(20px, 5vw, 72px); }
+      .logo { color: #fff; font: 800 2.5rem/1 Poppins, sans-serif; font-size: 25px; letter-spacing: 2px; text-decoration: none; }
+      .logo span { color: #CC005F; }
+
+      main { position: relative; flex: 1; display: grid; place-items: center; overflow: hidden; padding: 40px 24px 90px; text-align: center; }
+      .orbit { position: absolute; width: min(520px, 86vw); aspect-ratio: 1; border: 2px solid #CC005F; border-radius: 50%; border-right-color: transparent; border-bottom-color: transparent; opacity: .55; animation: spin 14s linear infinite; pointer-events: none; }
+      .orbit.two { width: min(600px, 96vw); border: 1px dashed rgba(196,164,255,.3); animation: spin 30s linear infinite reverse; }
+      @keyframes spin { to { transform: rotate(360deg); } }
+      .content { position: relative; max-width: 620px; }
+      .code {
+         margin: 0;
+         font: 800 clamp(96px, 20vw, 180px)/1 Poppins, sans-serif;
+         letter-spacing: -.06em;
+         background: linear-gradient(100deg, #ff8db7, #ff765e 55%, #c4a4ff);
+         -webkit-background-clip: text;
+         background-clip: text;
+         color: transparent;
+      }
+      h1 { margin: 10px 0 16px; font: 600 clamp(26px, 4vw, 36px)/1.2 Poppins, sans-serif; letter-spacing: -.03em; }
+      p { margin: 0 auto 34px; max-width: 480px; color: #c9c4d6; font-size: 17px; line-height: 1.8; }
+      .actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+      .btn { display: inline-flex; align-items: center; gap: 8px; padding: 14px 24px; border-radius: 12px; font: 600 15px/1.2 Poppins, sans-serif; text-decoration: none; transition: transform .3s ease, box-shadow .3s ease, background-color .3s ease; }
+      .btn.primary { color: #fff; background: linear-gradient(105deg, #cc005f, #f34862 52%, #ff7043); box-shadow: 0 12px 30px rgba(204,0,95,.28); }
+      .btn.secondary { color: #fff; border: 1px solid rgba(255,255,255,.22); background: rgba(255,255,255,.05); }
+      .btn:hover { transform: translateY(-3px); }
+      .btn.secondary:hover { background: rgba(255,255,255,.1); }
+      .btn:focus-visible { outline: 2px solid #ff8db7; outline-offset: 3px; }
+      footer { padding: 0 24px 28px; color: #6f6a7d; font-size: 14px; text-align: center; }
+      @media (prefers-reduced-motion: reduce) {
+         .orbit { animation: none; }
+         .btn { transition: none; }
+         .btn:hover { transform: none; }
+      }
+   </style>
+</head>
+<body>
+   <header>
+      <a class="logo" href="https://farhan2580.github.io/Portfolio/" data-home>FARHAN<span>.</span></a>
+   </header>
+
+   <main>
+      <div class="orbit two" aria-hidden="true"></div>
+      <div class="orbit" aria-hidden="true"></div>
+      <div class="content">
+         <p class="code" aria-hidden="true">404</p>
+         <h1>This page doesn't exist</h1>
+         <p>The link may be broken, or the page may have moved. Head back to the portfolio, or jump straight to my projects.</p>
+         <div class="actions">
+            <a class="btn primary" href="https://farhan2580.github.io/Portfolio/" data-home>Back to home</a>
+            <a class="btn secondary" href="https://farhan2580.github.io/Portfolio/#projects" data-home="#projects">See my projects</a>
+         </div>
+      </div>
+   </main>
+
+   <footer>&copy; 2026 Farhan Labib</footer>
+
+   <script>
+      // Online the site lives under /Portfolio/; on a local server it is the root folder.
+      const home = location.hostname.endsWith('github.io') ? '/Portfolio/' : '/';
+      document.querySelectorAll('[data-home]').forEach(link => {
+         link.href = home + (link.dataset.home || '');
+      });
+   </script>
+</body>
+</html>
